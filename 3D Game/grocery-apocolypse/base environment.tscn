@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://c8ftwwau5l7dk"]
+
+[ext_resource type="Script" uid="uid://cdq4myvq76hhn" path="res://character_body_3d.gd" id="1_eqwkv"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_wdwy5"]
+
+[sub_resource type="Sky" id="Sky_ob4cx"]
+sky_material = SubResource("ProceduralSkyMaterial_wdwy5")
+
+[sub_resource type="Environment" id="Environment_7axlq"]
+background_mode = 2
+sky = SubResource("Sky_ob4cx")
+ambient_light_color = Color(1, 1, 1, 1)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_i0uuj"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_i0uuj"]
+
+[node name="Node3D" type="Node3D" unique_id=258233133]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=2065973775]
+transform = Transform3D(0.9986185, -0.052546855, 1.04218856e-10, 0.037782695, 0.7180355, 0.69498044, -0.036519036, -0.6940204, 0.7190288, 0, 6.2805924, 5.851762)
+light_energy = 2.267
+light_indirect_energy = 7.178
+light_volumetric_fog_energy = 0.0
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=123142046]
+environment = SubResource("Environment_7axlq")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=39207798]
+transform = Transform3D(0.99995595, 0.0079808375, -0.004944074, -0.007959244, 0.99995875, 0.0043738163, 0.004978761, -0.00433429, 0.9999782, -1.7830522, -0.86806244, -3.9349735)
+use_collision = true
+size = Vector3(14.92334, 1, 17.427673)
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=718509924]
+script = ExtResource("1_eqwkv")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=2064261390]
+shape = SubResource("CapsuleShape3D_i0uuj")
+
+[node name="Head" type="Node3D" parent="CharacterBody3D" unique_id=210310198]
+
+[node name="Camera3D" type="Camera3D" parent="CharacterBody3D/Head" unique_id=832495151]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4302446, 0.013551235)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D" unique_id=127483633]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.641328, 0)
+mesh = SubResource("CapsuleMesh_i0uuj")
