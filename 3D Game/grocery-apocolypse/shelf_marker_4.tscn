@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://bjf32ooctjntf"]
+
+[ext_resource type="PackedScene" uid="uid://qkrwkgx40dkv" path="res://shelfMarker4.fbx" id="1_opbcp"]
+
+[node name="shelfMarker4" unique_id=195540750 instance=ExtResource("1_opbcp")]
