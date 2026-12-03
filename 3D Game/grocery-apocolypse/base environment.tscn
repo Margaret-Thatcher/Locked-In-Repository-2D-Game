@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://c8ftwwau5l7dk"]
 
-[ext_resource type="Script" uid="uid://cdq4myvq76hhn" path="res://character_body_3d.gd" id="1_eqwkv"]
+[ext_resource type="PackedScene" uid="uid://bewatfoy2qavl" path="res://MainPlayer.tscn" id="1_eqwkv"]
+[ext_resource type="PackedScene" uid="uid://de2jck1lk82ou" path="res://shelfMarker2.fbx" id="2_7axlq"]
+[ext_resource type="PackedScene" uid="uid://qkrwkgx40dkv" path="res://shelfMarker4.fbx" id="3_ob4cx"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_wdwy5"]
 
@@ -11,10 +13,6 @@ sky_material = SubResource("ProceduralSkyMaterial_wdwy5")
 background_mode = 2
 sky = SubResource("Sky_ob4cx")
 ambient_light_color = Color(1, 1, 1, 1)
-
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_i0uuj"]
-
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_i0uuj"]
 
 [node name="Node3D" type="Node3D" unique_id=258233133]
 
@@ -29,21 +27,254 @@ shadow_enabled = true
 environment = SubResource("Environment_7axlq")
 
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=39207798]
-transform = Transform3D(0.99995595, 0.0079808375, -0.004944074, -0.007959244, 0.99995875, 0.0043738163, 0.004978761, -0.00433429, 0.9999782, -1.7830522, -0.86806244, -3.9349735)
+transform = Transform3D(0.99995595, 0.0079808375, -0.004944074, -0.007959244, 0.99995875, 0.0043738163, 0.004978761, -0.00433429, 0.9999782, -19.838623, -0.74336916, -8.413382)
 use_collision = true
-size = Vector3(14.92334, 1, 17.427673)
+size = Vector3(80.11267, 1, 54.515976)
 
-[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=718509924]
-script = ExtResource("1_eqwkv")
+[node name="MainPlayer" parent="." unique_id=1590159726 instance=ExtResource("1_eqwkv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4932518, 0.014401197, -2.096243)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=2064261390]
-shape = SubResource("CapsuleShape3D_i0uuj")
+[node name="ProduceShelf" parent="." unique_id=622343126 instance=ExtResource("2_7axlq")]
+transform = Transform3D(-0.414237, 0, 34.997547, 0, 35, 0, -34.997547, 0, -0.414237, 12.921668, 0.08699757, -3.3796675)
 
-[node name="Head" type="Node3D" parent="CharacterBody3D" unique_id=210310198]
+[node name="ProduceShelf4" parent="." unique_id=577886408 instance=ExtResource("2_7axlq")]
+transform = Transform3D(-0.414237, 0, 34.997547, 0, 35, 0, -34.997547, 0, -0.414237, 12.921668, 0.1960144, -11.550718)
 
-[node name="Camera3D" type="Camera3D" parent="CharacterBody3D/Head" unique_id=832495151]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4302446, 0.013551235)
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ProduceShelf4" unique_id=1372909406]
+transform = Transform3D(1.0000001, 0, 1.8626451e-09, 0, 1, 0, -1.8626451e-09, 0, 1.0000001, -0.029870749, 0, -0.00035354495)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D" unique_id=127483633]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.641328, 0)
-mesh = SubResource("CapsuleMesh_i0uuj")
+[node name="ProduceShelf5" parent="." unique_id=1690344954 instance=ExtResource("2_7axlq")]
+transform = Transform3D(-0.414237, 0, 34.997547, 0, 35, 0, -34.997547, 0, -0.414237, 7.0256357, 0.1960144, -11.550718)
+
+[node name="ProduceShelf6" parent="." unique_id=904129037 instance=ExtResource("2_7axlq")]
+transform = Transform3D(-0.414237, 0, 34.997547, 0, 35, 0, -34.997547, 0, -0.414237, 7.0256357, 0.1960144, -3.1904554)
+
+[node name="ProduceShelf7" parent="." unique_id=1681815020 instance=ExtResource("2_7axlq")]
+transform = Transform3D(-0.414237, 0, 34.997547, 0, 35, 0, -34.997547, 0, -0.414237, 7.0256357, 0.1960144, 4.7237005)
+
+[node name="ProduceShelf8" parent="." unique_id=557037650 instance=ExtResource("2_7axlq")]
+transform = Transform3D(-0.414237, 0, 34.997547, 0, 35, 0, -34.997547, 0, -0.414237, 7.0256357, 0.1960144, 12.701844)
+
+[node name="ProduceShelf2" parent="." unique_id=2005464881 instance=ExtResource("2_7axlq")]
+transform = Transform3D(-0.414237, 0, 34.997547, 0, 35, 0, -34.997547, 0, -0.414237, 12.921668, 0.1960144, 4.3346043)
+
+[node name="ProduceShelf3" parent="." unique_id=996027150 instance=ExtResource("2_7axlq")]
+transform = Transform3D(-0.414237, 0, 34.997547, 0, 35, 0, -34.997547, 0, -0.414237, 12.921668, 0.1960144, 12.873322)
+
+[node name="shelfMarker4" parent="." unique_id=195540750 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -3.6381767, -0.5566192, 5.1334)
+
+[node name="shelfMarker5" parent="." unique_id=621097685 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -3.6381767, -0.5566192, -0.43483877)
+
+[node name="shelfMarker7" parent="." unique_id=1218547891 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -3.6381767, -0.5566192, -11.533825)
+
+[node name="shelfMarker8" parent="." unique_id=1303618834 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -3.6381767, -0.5566192, -17.064228)
+
+[node name="shelfMarker9" parent="." unique_id=294591816 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -3.6381767, -0.5566192, -22.591713)
+
+[node name="shelfMarker10" parent="." unique_id=91339329 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -5.433319, -0.5566192, -22.591713)
+
+[node name="shelfMarker11" parent="." unique_id=387055641 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -5.433319, -0.5566192, -17.02829)
+
+[node name="shelfMarker12" parent="." unique_id=2115876774 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -5.433319, -0.5566192, -11.44736)
+
+[node name="shelfMarker14" parent="." unique_id=1859351157 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -5.433319, -0.5566192, -0.33696747)
+
+[node name="shelfMarker15" parent="." unique_id=1014821933 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -5.433319, -0.5566192, 5.152934)
+
+[node name="shelfMarker16" parent="." unique_id=1183077141 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -10.912216, -0.5566192, 5.1334)
+
+[node name="shelfMarker17" parent="." unique_id=1049722932 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -10.912216, -0.5566192, -0.43483877)
+
+[node name="shelfMarker19" parent="." unique_id=32714545 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -10.912216, -0.5566192, -11.533825)
+
+[node name="shelfMarker20" parent="." unique_id=437495908 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -10.912216, -0.5566192, -17.064228)
+
+[node name="shelfMarker21" parent="." unique_id=654181974 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -10.912216, -0.5566192, -22.591713)
+
+[node name="shelfMarker22" parent="." unique_id=154946115 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -12.707359, -0.5566192, -22.591713)
+
+[node name="shelfMarker23" parent="." unique_id=1271965085 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -12.707359, -0.5566192, -17.02829)
+
+[node name="shelfMarker24" parent="." unique_id=1296781928 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -12.707359, -0.5566192, -11.44736)
+
+[node name="shelfMarker26" parent="." unique_id=1072331563 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -12.707359, -0.5566192, -0.33696747)
+
+[node name="shelfMarker27" parent="." unique_id=812514016 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -12.707359, -0.5566192, 5.152934)
+
+[node name="shelfMarker28" parent="." unique_id=1840939456 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -17.897358, -0.5566192, 5.1334)
+
+[node name="shelfMarker29" parent="." unique_id=1285879789 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -17.897358, -0.5566192, -0.43483877)
+
+[node name="shelfMarker31" parent="." unique_id=2125833585 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -17.897358, -0.5566192, -11.533825)
+
+[node name="shelfMarker32" parent="." unique_id=1965840622 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -17.897358, -0.5566192, -17.064228)
+
+[node name="shelfMarker33" parent="." unique_id=1372812775 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -17.897358, -0.5566192, -22.591713)
+
+[node name="shelfMarker34" parent="." unique_id=1074770235 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -19.692501, -0.5566192, -22.591713)
+
+[node name="shelfMarker35" parent="." unique_id=486210980 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -19.692501, -0.5566192, -17.02829)
+
+[node name="shelfMarker36" parent="." unique_id=769450275 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -19.692501, -0.5566192, -11.44736)
+
+[node name="shelfMarker38" parent="." unique_id=1555421173 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -19.692501, -0.5566192, -0.33696747)
+
+[node name="shelfMarker39" parent="." unique_id=518579248 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -19.692501, -0.5566192, 5.152934)
+
+[node name="shelfMarker40" parent="." unique_id=1384877357 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -24.6162, -0.5566192, 5.1334)
+
+[node name="shelfMarker41" parent="." unique_id=266613402 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -24.6162, -0.5566192, -0.43483877)
+
+[node name="shelfMarker43" parent="." unique_id=1672758329 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -24.6162, -0.5566192, -11.533825)
+
+[node name="shelfMarker44" parent="." unique_id=413129901 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -24.6162, -0.5566192, -17.064228)
+
+[node name="shelfMarker45" parent="." unique_id=52726836 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -24.6162, -0.5566192, -22.591713)
+
+[node name="shelfMarker46" parent="." unique_id=161425638 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -26.411343, -0.5566192, -22.591713)
+
+[node name="shelfMarker47" parent="." unique_id=975340921 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -26.411343, -0.5566192, -17.02829)
+
+[node name="shelfMarker48" parent="." unique_id=239477457 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -26.411343, -0.5566192, -11.44736)
+
+[node name="shelfMarker50" parent="." unique_id=1022924889 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -26.411343, -0.5566192, -0.33696747)
+
+[node name="shelfMarker51" parent="." unique_id=107994973 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -26.411343, -0.5566192, 5.152934)
+
+[node name="shelfMarker52" parent="." unique_id=1905828876 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -31.45356, -0.5566192, 5.1334)
+
+[node name="shelfMarker53" parent="." unique_id=1131244169 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -31.45356, -0.5566192, -0.43483877)
+
+[node name="shelfMarker55" parent="." unique_id=346035158 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -31.45356, -0.5566192, -11.533825)
+
+[node name="shelfMarker56" parent="." unique_id=845681886 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -31.45356, -0.5566192, -17.064228)
+
+[node name="shelfMarker57" parent="." unique_id=32050057 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -31.45356, -0.5566192, -22.591713)
+
+[node name="shelfMarker58" parent="." unique_id=2126813689 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -33.248703, -0.5566192, -22.591713)
+
+[node name="shelfMarker59" parent="." unique_id=2063028780 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -33.248703, -0.5566192, -17.02829)
+
+[node name="shelfMarker60" parent="." unique_id=1943177251 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -33.248703, -0.5566192, -11.44736)
+
+[node name="shelfMarker62" parent="." unique_id=1711818124 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -33.248703, -0.5566192, -0.33696747)
+
+[node name="shelfMarker63" parent="." unique_id=1791040773 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -33.248703, -0.5566192, 5.152934)
+
+[node name="shelfMarker64" parent="." unique_id=162211119 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -38.427425, -0.5566192, 5.1334)
+
+[node name="shelfMarker65" parent="." unique_id=1383529200 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -38.427425, -0.5566192, -0.43483877)
+
+[node name="shelfMarker67" parent="." unique_id=73969672 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -38.427425, -0.5566192, -11.533825)
+
+[node name="shelfMarker68" parent="." unique_id=237416496 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -38.427425, -0.5566192, -17.064228)
+
+[node name="shelfMarker69" parent="." unique_id=1383167909 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -38.427425, -0.5566192, -22.591713)
+
+[node name="shelfMarker70" parent="." unique_id=1339308328 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -40.22257, -0.5566192, -22.591713)
+
+[node name="shelfMarker71" parent="." unique_id=1323670203 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -40.22257, -0.5566192, -17.02829)
+
+[node name="shelfMarker72" parent="." unique_id=2009685849 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -40.22257, -0.5566192, -11.44736)
+
+[node name="shelfMarker74" parent="." unique_id=1053224066 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -40.22257, -0.5566192, -0.33696747)
+
+[node name="shelfMarker75" parent="." unique_id=409247005 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -40.22257, -0.5566192, 5.152934)
+
+[node name="shelfMarker76" parent="." unique_id=1380183754 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -38.427425, -0.5566192, 10.644139)
+
+[node name="shelfMarker77" parent="." unique_id=1303116836 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -40.22257, -0.5566192, 10.663673)
+
+[node name="shelfMarker78" parent="." unique_id=397130519 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -31.453064, -0.5566192, 10.644139)
+
+[node name="shelfMarker79" parent="." unique_id=1576902189 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -33.248207, -0.5566192, 10.663673)
+
+[node name="shelfMarker80" parent="." unique_id=1400533964 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -24.60174, -0.5566192, 10.644139)
+
+[node name="shelfMarker81" parent="." unique_id=1418909095 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -26.396883, -0.5566192, 10.663673)
+
+[node name="shelfMarker82" parent="." unique_id=2049662427 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -17.897213, -0.5566192, 10.644139)
+
+[node name="shelfMarker83" parent="." unique_id=231248631 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -19.692356, -0.5566192, 10.663673)
+
+[node name="shelfMarker84" parent="." unique_id=371027124 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -10.936066, -0.5566192, 10.644139)
+
+[node name="shelfMarker85" parent="." unique_id=1488606875 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -12.731209, -0.5566192, 10.663673)
+
+[node name="shelfMarker86" parent="." unique_id=1073252453 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10.000001, 0, -10, 0, -4.371139e-07, -3.6385808, -0.5566192, 10.644139)
+
+[node name="shelfMarker87" parent="." unique_id=1230704563 instance=ExtResource("3_ob4cx")]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10.000001, 0, 10, 0, -4.371139e-07, -5.433724, -0.5566192, 10.663673)
+
+[editable path="ProduceShelf"]

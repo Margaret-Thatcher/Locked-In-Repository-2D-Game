@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bq3aff18os0lj"]
+
+[ext_resource type="PackedScene" uid="uid://de2jck1lk82ou" path="res://shelfMarker2.fbx" id="1_tq6ba"]
+
+[sub_resource type="Skin" id="Skin_doy4q"]
+
+[node name="shelfMarker2" unique_id=622343126 instance=ExtResource("1_tq6ba")]
+
+[node name="Box006" parent="." index="0" unique_id=1967096129]
+transform = Transform3D(35, 0, 0, 0, -1.5298986e-06, 35, 0, -35, -1.5298986e-06, 1.821976, 1.0592989, 0.42420205)
+skin = SubResource("Skin_doy4q")
+
+[node name="Box007" parent="." index="1" unique_id=1727528744]
+transform = Transform3D(-1.5298986e-06, -41.229, -1.8021768e-06, 0, -1.8021768e-06, 41.229, -35, 1.8021768e-06, 7.877565e-14, 0.06223651, -0.016628442, -0.030447753)

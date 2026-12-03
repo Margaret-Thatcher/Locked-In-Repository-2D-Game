@@ -2,7 +2,7 @@ extends CharacterBody3D
 
 
 const SPEED = 5.0
-const JUMP_VELOCITY = 4.5
+const JUMP_VELOCITY = 3
 const BOB_FREQ = 3
 const BOB_AMP = 0.05
 #for head bobble
