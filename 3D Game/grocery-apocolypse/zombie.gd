@@ -1,6 +1,6 @@
 extends CharacterBody3D
 
-@export var speed = 5.5
+@export var speed = 3.0
 
 var state = "idle"
 var player = null
