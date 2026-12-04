@@ -1,0 +1,64 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1793721695
+icon.svg::CompressedTexture2D::361039589716862850::1791586222::1791586222::1::::<><><>0<>0<>2dd01d7e0656c6ec7b6fb01203d64f0a<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+itemsP2.PNG::CompressedTexture2D::791877100694232805::1793719860::1793719882::1::::<><><>0<>0<>95df8cc30912c0c409b875e008b9ca9c<>res://.godot/imported/itemsP2.PNG-ff2426f95e0169f7c7f25a34da169b38.ctex::
+Ithaca-LVB75.ttf::FontFile::7994309924079769699::1793375437::1793375437::1::::<><><>0<>0<>b7d11b676540f9e6c0cc86c484f071f1<>res://.godot/imported/Ithaca-LVB75.ttf-dcbe292c1de11b4147f1e407dc332202.fontdata::
+README.md::TextFile::-1::1793371908::0::1::::<><><>0<>0<><>::
+startandlibraryitems.PNG::CompressedTexture2D::6659170647453522509::1793204190::1793371926::1::::<><><>0<>0<>bccf82ddda89f1433ff4878f598c3396<>res://.godot/imported/startandlibraryitems.PNG-af2fb9723013e57c194b36698450cc57.ctex::
+tutorialpage.gd::GDScript::3891144628492223622::1793719676::0::1::::<>Control<><>0<>0<><>::
+tutorialtext.PNG::CompressedTexture2D::6435398987863148097::1793721675::1793721698::1::::<><><>0<>0<>b61f45589f9dd360fe0a1cb3d301486e<>res://.godot/imported/tutorialtext.PNG-8f3acdc605bf414ce931d0239c19b3ec.ctex::
+::res://Animations 2D Game/::1793379870
+Book Collect.png::CompressedTexture2D::9176233383766037624::1793204238::1793371925::1::::<><><>0<>0<>e8b8a9dd63e9ebe31ca12956fc701b4b<>res://.godot/imported/Book Collect.png-99270db064d7fe87450e23c4ec0593fc.ctex::
+bookshelf.png::CompressedTexture2D::616845935107936325::1793204238::1793371925::1::::<><><>0<>0<>7fff7df9d4c78be51ebf9cb7fbce231a<>res://.godot/imported/bookshelf.png-2f3aaaf68c98d115081e15623eca27ef.ctex::
+Floor Grid.png::CompressedTexture2D::7510321338787899780::1793123816::1793226782::1::::<><><>0<>0<>27fb064459d708c9ae21740a15dd6494<>res://.godot/imported/Floor Grid.png-4c9bb9dfcd21eb53ea58516a0d3c8f1c.ctex::
+Idle.png::CompressedTexture2D::3454061584469480114::1793121765::1793226782::1::::<><><>0<>0<>557c6946eb34a47dbb811a4ada1dfac4<>res://.godot/imported/Idle.png-4ba5f92a42b883ea4901a0de45e50491.ctex::
+Jumpscare V2.png::CompressedTexture2D::3707248912996743067::1793123816::1793226782::1::::<><><>0<>0<>9fe8bdaa3b27bd5a7ea9783e40fc46af<>res://.godot/imported/Jumpscare V2.png-17f319103a3da565732aea0470381562.ctex::
+Jumpscare.png::CompressedTexture2D::5444590719501423572::1793121544::1793226782::1::::<><><>0<>0<>69c60d8d47fda0e74d7c31d82bcf34ed<>res://.godot/imported/Jumpscare.png-62f0d17b203d971bce698b39017f23f9.ctex::
+Scary Ahh Demon.png::CompressedTexture2D::5075704508630654126::1793121544::1793226782::1::::<><><>0<>0<>4343781bdfbb4289ce60c1b975b58d5f<>res://.godot/imported/Scary Ahh Demon.png-c4dcdf051a8c752812f02a1bb185a78d.ctex::
+Walking backward.png::CompressedTexture2D::4692362914845507266::1793121544::1793226782::1::::<><><>0<>0<>020daefa9fabfc06ba88522a8e477a74<>res://.godot/imported/Walking backward.png-d9d5bf4586e804b6837801d6c9245fd2.ctex::
+Walking forward.png::CompressedTexture2D::2228453235294058330::1793121544::1793226782::1::::<><><>0<>0<>412e4326e09e45bf001969e17449b01c<>res://.godot/imported/Walking forward.png-3224a875057db8c337ea021e9aff9ab5.ctex::
+Walking right.png::CompressedTexture2D::8636377344027443408::1793121544::1793226782::1::::<><><>0<>0<>ad8067ecf74e59c83665f7171dada5a8<>res://.godot/imported/Walking right.png-e56348c68b27dd1bc61e52b2388aada8.ctex::
+You Passed!.png::CompressedTexture2D::3016348206178971532::1793379850::1793379870::1::::<><><>0<>0<>647e2ea67e0fd7e6fbb85c8bc7834787<>res://.godot/imported/You Passed!.png-f839e24b1feca48c76908fe52ef72a74.ctex::
+::res://Book/::1793719687
+book.gd::GDScript::4134138317197185172::1793719687::0::1::::<>AnimatedSprite2D<><>0<>0<><>::
+book.tscn::PackedScene::8078401060681315023::1793719687::0::1::::<><><>0<>0<><>::uid://d30bht8k7xll5::::res://Animations 2D Game/Book Collect.png<>uid://by5uwid6n5k5q::::res://Book/book.gd<>uid://d4drvqkpuhxlt::::res://Sound Effects/GOOD PAGE TURN.mp3
+::res://Furniture/::1793379850
+armchair.tscn::PackedScene::4660100342768638449::1793371908::0::1::::<><><>0<>0<><>::uid://c140tkg1r1bqj::::res://startandlibraryitems.PNG
+bookshelf.tscn::PackedScene::4754124111352066291::1793371908::0::1::::<><><>0<>0<><>::uid://c140tkg1r1bqj::::res://startandlibraryitems.PNG
+bookshelf_2.tscn::PackedScene::6222951119823178815::1793371908::0::1::::<><><>0<>0<><>::uid://c140tkg1r1bqj::::res://startandlibraryitems.PNG
+bookshelf_3.tscn::PackedScene::7142646842912741147::1793371908::0::1::::<><><>0<>0<><>::uid://c140tkg1r1bqj::::res://startandlibraryitems.PNG
+cabinet.tscn::PackedScene::3212372607321139057::1793371908::0::1::::<><><>0<>0<><>::uid://c140tkg1r1bqj::::res://startandlibraryitems.PNG
+chair.tscn::PackedScene::2456904972479857530::1793371908::0::1::::<><><>0<>0<><>::uid://c140tkg1r1bqj::::res://startandlibraryitems.PNG
+crate.tscn::PackedScene::3088840215810797589::1793371908::0::1::::<><><>0<>0<><>::uid://c140tkg1r1bqj::::res://startandlibraryitems.PNG
+front_desk.gd::GDScript::8311602128938226488::1793379850::0::1::::<>StaticBody2D<><>0<>0<><>::
+front_desk.tscn::PackedScene::4287516698149939840::1793371908::0::1::::<><><>0<>0<><>::uid://dqog4w4rvf44s::::res://Furniture/front_desk.gd<>uid://c140tkg1r1bqj::::res://startandlibraryitems.PNG
+::res://Ghost/::1793382172
+ghost.gd::GDScript::1617081154156126377::1793382172::0::1::::<>Area2D<><>0<>0<><>::
+ghost.tscn::PackedScene::8475174761325952050::1793382172::0::1::::<><><>0<>0<><>::uid://xbldcpespu5f::::res://Ghost/ghost.gd<>uid://cekyd2d07cr8y::::res://Animations 2D Game/Scary Ahh Demon.png<>uid://b1ev2rfvu1edb::::res://Sound Effects/Creepy Wind - Sound Effect [Perfect Cut].mp3
+::res://Jumpscare/::1793371908
+jumpscare.gd::GDScript::1829604993395212832::1793371908::0::1::::<>AnimatedSprite2D<><>0<>0<><>::
+jumpscare.tscn::PackedScene::5680350573054352810::1793371908::0::1::::<><><>0<>0<><>::uid://bs2233ijdgjdr::::res://Animations 2D Game/Jumpscare V2.png<>uid://1cjld601t5ei::::res://Jumpscare/jumpscare.gd<>uid://c7intbjbqy1vy::::res://Sound Effects/FNAF 1 Jumpscare Sound Backwards.mp3
+::res://lab-3/::1793121544
+::res://Library/::1793719762
+library.tscn::PackedScene::7579144768659688988::1793379850::0::1::::<><><>0<>0<><>::uid://biulpj13g4h3p::::res://Library/library_tileset.tres<>uid://cuwpdixyer6b0::::res://Furniture/bookshelf_2.tscn<>uid://c807l5snpure6::::res://Furniture/bookshelf_3.tscn<>uid://b8y6y2lmglfkt::::res://Furniture/bookshelf.tscn<>uid://bl1dkpqlo4p10::::res://Furniture/cabinet.tscn<>uid://bbae4pa3x6pvm::::res://Furniture/chair.tscn<>uid://b7nnf3ujqbdft::::res://Furniture/armchair.tscn<>uid://bkai0nu2p47c0::::res://Furniture/crate.tscn<>uid://dndic5qyfyrhn::::res://Book/book.tscn<>uid://b2c51kj0sqmcm::::res://Furniture/front_desk.tscn<>uid://cklnapiqhy0ob::::res://Player/player.tscn<>uid://ds0o5i6yvlje5::::res://Ghost/ghost.tscn
+library_tileset.tres::TileSet::2989914175863985067::1793719762::0::1::::<><><>0<>0<><>::uid://dfab5o3c2dwmm::::res://Animations 2D Game/Floor Grid.png
+::res://Player/::1793371908
+player.gd::GDScript::4144483279336641759::1793371908::0::1::::<>CharacterBody2D<><>0<>0<><>::
+player.tscn::PackedScene::5498228080913128817::1793371908::0::1::::<><><>0<>0<><>::uid://b0bvbfobfn1a6::::res://Player/player.gd<>uid://bphf5io4lcxo1::::res://Animations 2D Game/Idle.png<>uid://60qkf46lyx8m::::res://Animations 2D Game/Walking forward.png<>uid://dvbr4xi8ag5ls::::res://Animations 2D Game/Walking right.png<>uid://b74asct07shfm::::res://Animations 2D Game/Walking backward.png<>uid://bd0ohfec2rr7s::::res://Sound Effects/wood floor creaks sound wood floor creaking sound effect.mp3
+::res://Screens/::1793721578
+game_over.gd::GDScript::7568045417164671727::1793371908::0::1::::<>Control<><>0<>0<><>::
+game_over.tscn::PackedScene::7627758238862820958::1793371908::0::1::::<><><>0<>0<><>::uid://df3auqjn15hoh::::res://Screens/game_over.gd
+start_screen.gd::GDScript::1372931757507162924::1793721389::0::1::::<>Control<><>0<>0<><>::
+start_screen.tscn::PackedScene::7662773057921178740::1793721578::0::1::::<><><>0<>0<><>::uid://ttb8rgpn3atw::::res://Screens/start_screen.gd<>uid://c140tkg1r1bqj::::res://startandlibraryitems.PNG<>uid://ljudn1pbyowr::::res://itemsP2.PNG<>uid://cvw81mpt0wkm3::::res://tutorialtext.PNG
+tutorialpage.tscn::PackedScene::587823188184882047::1793719853::0::1::::<><><>0<>0<><>::uid://cvw81mpt0wkm3::::res://tutorialtext.PNG
+win_screen.gd::GDScript::5522669081007833403::1793371908::0::1::::<>Control<><>0<>0<><>::
+win_screen.tscn::PackedScene::1448416941747011682::1793721537::0::1::::<><><>0<>0<><>::uid://ckxhs2e4xghvv::::res://Screens/win_screen.gd<>uid://dl5rd7vudtjm6::::res://Ithaca-LVB75.ttf
+You Passed!.tscn::PackedScene::8620821715900183983::1793379850::0::1::::<><><>0<>0<><>::uid://bi8e2xj0lgw8s::::res://Animations 2D Game/You Passed!.png<>uid://7ogajnhgxigh::::res://Screens/you_passed!.gd
+you_passed!.gd::GDScript::2275309080050060075::1793379850::0::1::::<>Sprite2D<><>0<>0<><>::
+::res://Sound Effects/::1793719753
+Coin Collect Sound Effect.mp3::AudioStreamMP3::269921348165238905::1793719687::1793719698::1::::<><><>0<>0<>0a067b420ee9f0f163dcd347229c233c<>res://.godot/imported/Coin Collect Sound Effect.mp3-c99e7d4185a16583c37ac2d55b7f80d0.mp3str::
+Creepy Wind - Sound Effect [Perfect Cut].mp3::AudioStreamMP3::4220912304184581863::1793123816::1793371925::1::::<><><>0<>0<>e0259676f969f7aadac730af11b2c4b6<>res://.godot/imported/Creepy Wind - Sound Effect [Perfect Cut].mp3-67c1476359e6271de97aca799a439af1.mp3str::
+FNAF 1 Jumpscare Sound Backwards.mp3::AudioStreamMP3::7036222703320254442::1793371908::1793371925::1::::<><><>0<>0<>732bf67a26ddd3f5610da26407d3d385<>res://.godot/imported/FNAF 1 Jumpscare Sound Backwards.mp3-be8e45e9e8c209994d5f11f600b7f5cd.mp3str::
+GOOD PAGE TURN.mp3::AudioStreamMP3::9202002196923660989::1793719687::1793719698::1::::<><><>0<>0<>b7126a3cfc70512455fc3edeed81baf5<>res://.godot/imported/GOOD PAGE TURN.mp3-561b871c1323547c87536abfe78fadc2.mp3str::
+IMG_5293.PNG::CompressedTexture2D::5241695772650067554::1793719750::1793719753::1::::<><><>0<>0<>babba9d7cb2a2498d8a3bf64af5bc361<>res://.godot/imported/IMG_5293.PNG-c80645f7dc3be33b3c276d5acdde2d4e.ctex::
+wood floor creaks sound wood floor creaking sound effect.mp3::AudioStreamMP3::2649459465838366606::1793123816::1793371925::1::::<><><>0<>0<>5bfdd57a5e9a008cd7c8e0195796bcf8<>res://.godot/imported/wood floor creaks sound wood floor creaking sound effect.mp3-47f64cc6d6822cb90e7b3fee57426e31.mp3str::
