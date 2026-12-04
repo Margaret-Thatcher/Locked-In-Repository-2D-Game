@@ -34,11 +34,16 @@ func _on_vision_body_entered(body):
 	if body.is_in_group("player"):
 		player = body
 		state = "chasing"
+		$AnimationPlayer.play("walk")
 
 
 func _on_vision_body_exited(body):
 	if body.is_in_group("player"):
 		state = "idle"
+		$AnimationPlayer.stop()
+		$Model.rotation.x = 0
+		$Model.rotation.z = 0
+		$Model.position.y = 0
 
 
 func _on_hitbox_body_entered(body):
