@@ -87,10 +87,10 @@ text = "The store is full of zombies and you only came for a few things.
 WASD to move, Shift to sprint, Space to jump, mouse to look.
 Esc lets go of the mouse.
 
-Walk up to the items on your shopping list to pick them up. The yellow names show where they are.
+Walk up close to an item on your shopping list and press E to collect it. The yellow names show where they are.
 Once you have everything, go to the register.
 
-Zombies chase you when they see you. They are faster than you walking but slower than you sprinting. If one touches you, you lose."
+Zombies are slow, but they chase you when they see you and never stop. Keep moving and avoid dead ends. If one touches you, you lose."
 horizontal_alignment = 1
 autowrap_mode = 3
 

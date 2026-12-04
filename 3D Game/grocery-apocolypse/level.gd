@@ -10,7 +10,7 @@ var finished = false
 func _ready():
 	player.add_to_group("player")
 	update_list()
-	show_message("Get everything on your list, then go to the register!")
+	show_message("Press E near an item to collect it, then go to the register!")
 
 
 func collect(item_name):
