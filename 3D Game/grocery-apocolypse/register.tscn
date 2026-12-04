@@ -1,0 +1,39 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://cashier.fbx" id="1_cashier"]
+[ext_resource type="Script" path="res://register.gd" id="2_reg"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_counter"]
+size = Vector3(4.2, 1.3, 0.7)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_zone"]
+size = Vector3(7, 3, 7)
+
+[node name="Register" type="StaticBody3D"]
+
+[node name="Model" parent="." instance=ExtResource("1_cashier")]
+transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, 2.4, 0.43, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.65, 0)
+shape = SubResource("BoxShape3D_counter")
+
+[node name="Area3D" type="Area3D" parent="."]
+script = ExtResource("2_reg")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+shape = SubResource("BoxShape3D_zone")
+
+[node name="Label3D" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6, 0)
+pixel_size = 0.015
+billboard = 1
+no_depth_test = true
+modulate = Color(0.4, 1, 0.4, 1)
+outline_modulate = Color(0, 0, 0, 1)
+text = "REGISTER"
+font_size = 48
+outline_size = 12
+
+[connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]

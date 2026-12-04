@@ -1,0 +1,95 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://level.gd" id="1_level"]
+[ext_resource type="PackedScene" path="res://base environment.tscn" id="2_store"]
+[ext_resource type="PackedScene" path="res://register.tscn" id="3_register"]
+[ext_resource type="PackedScene" path="res://item.tscn" id="4_item"]
+[ext_resource type="PackedScene" path="res://zombie.tscn" id="5_zombie"]
+[ext_resource type="NavigationMesh" path="res://store_navmesh.res" id="6_nav"]
+
+
+[node name="Level" type="Node3D"]
+script = ExtResource("1_level")
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
+navigation_mesh = ExtResource("6_nav")
+
+[node name="Store" parent="NavigationRegion3D" instance=ExtResource("2_store")]
+
+[node name="Register" parent="NavigationRegion3D" instance=ExtResource("3_register")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.243, 12)
+
+[node name="Items" type="Node3D" parent="."]
+
+[node name="Apple" parent="Items" instance=ExtResource("4_item")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.8, 1.4, 3.0)
+item_name = "Apple"
+product = NodePath("../../NavigationRegion3D/Store/Apple")
+
+[node name="Bread" parent="Items" instance=ExtResource("4_item")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.2, 2.1, -11.3)
+item_name = "Bread"
+product = NodePath("../../NavigationRegion3D/Store/Bread")
+
+[node name="Bread2" parent="Items" instance=ExtResource("4_item")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.9, 2.1, -11.3)
+item_name = "Bread"
+product = NodePath("../../NavigationRegion3D/Store/Bread2")
+
+[node name="Chocolate" parent="Items" instance=ExtResource("4_item")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.0, 2.0, 10.2)
+item_name = "Chocolate"
+product = NodePath("../../NavigationRegion3D/Store/ChocolateRigidBody/chocolate")
+
+[node name="Chocolate2" parent="Items" instance=ExtResource("4_item")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.1, 1.8, -10.7)
+item_name = "Chocolate"
+product = NodePath("../../NavigationRegion3D/Store/ChocolateRigidBody/chocolate2")
+
+[node name="IceCream" parent="Items" instance=ExtResource("4_item")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -54.7, 1.0, -18.7)
+item_name = "Ice Cream"
+product = NodePath("../../NavigationRegion3D/Store/IceCream")
+
+[node name="Zombies" type="Node3D" parent="."]
+
+[node name="Zombie" parent="Zombies" instance=ExtResource("5_zombie")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.0, 0.5, -7.6)
+
+[node name="Zombie2" parent="Zombies" instance=ExtResource("5_zombie")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -44.0, 0.5, -10.0)
+
+[node name="Zombie3" parent="Zombies" instance=ExtResource("5_zombie")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -32.0, 0.5, 14.0)
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="ListLabel" type="Label" parent="HUD"]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 320.0
+offset_bottom = 260.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 24
+text = "SHOPPING LIST"
+
+[node name="Message" type="Label" parent="HUD"]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -400.0
+offset_top = 24.0
+offset_right = 400.0
+offset_bottom = 70.0
+grow_horizontal = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 28
+horizontal_alignment = 1
+
+[node name="MessageTimer" type="Timer" parent="."]
+wait_time = 4.0
+one_shot = true
+
+[connection signal="timeout" from="MessageTimer" to="." method="_on_message_timer_timeout"]
