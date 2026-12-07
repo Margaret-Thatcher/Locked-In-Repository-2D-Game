@@ -1,8 +1,9 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://cl036r35ewoav"]
 
-[ext_resource type="Script" path="res://win_screen.gd" id="1_screen"]
+[ext_resource type="Script" uid="uid://biujdetidiubg" path="res://win_screen.gd" id="1_screen"]
+[ext_resource type="FontFile" uid="uid://c0p2qr4ao1m7v" path="res://AikoMatcha-3aOeZ.ttf" id="2_wmwda"]
 
-[node name="Screen" type="Control"]
+[node name="Screen" type="Control" unique_id=1608246674]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,7 +12,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_screen")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=807118987]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -20,7 +21,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
-[node name="CenterContainer" type="CenterContainer" parent="."]
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=740913905]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -28,19 +29,20 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1147148577]
 custom_minimum_size = Vector2(800, 0)
 layout_mode = 2
 theme_override_constants/separation = 40
 
-[node name="Label" type="Label" parent="CenterContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer" unique_id=404033128]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("2_wmwda")
 theme_override_font_sizes/font_size = 56
 text = "You got everything on the list and made it to the register!"
 horizontal_alignment = 1
 autowrap_mode = 3
 
-[node name="Button" type="Button" parent="CenterContainer/VBoxContainer"]
+[node name="Button" type="Button" parent="CenterContainer/VBoxContainer" unique_id=149367081]
 custom_minimum_size = Vector2(300, 60)
 layout_mode = 2
 size_flags_horizontal = 4
