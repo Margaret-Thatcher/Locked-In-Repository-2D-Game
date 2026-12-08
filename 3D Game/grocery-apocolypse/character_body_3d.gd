@@ -12,7 +12,7 @@ const BOB_AMP = 0.05
 @onready var head: Node3D = $Head
 @onready var camera: Camera3D = $Head/Camera3D
 #for head bobble
-
+@onready var ShoppingCartSound = $ShoppingCartSound
 var bob_time = 0.0
 var head_start_y = 0.0
 #for head bobble
