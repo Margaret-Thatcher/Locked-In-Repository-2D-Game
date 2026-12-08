@@ -15,7 +15,7 @@
 [ext_resource type="PackedScene" uid="uid://qrafgpvhpa80" path="res://Eggs.fbx" id="13_5x6tp"]
 [ext_resource type="PackedScene" uid="uid://evtpjc52birm" path="res://Bread.fbx" id="14_31800"]
 [ext_resource type="PackedScene" uid="uid://ciogctj1xhpkr" path="res://grapes.fbx" id="15_wmws1"]
-[ext_resource type="PackedScene" uid="uid://b2gasyv6tq7n1" path="res://Apple.fbx" id="16_p3oif"]
+[ext_resource type="PackedScene" uid="uid://b2gasyv6tq7n1" path="res://apple.fbx" id="16_p3oif"]
 [ext_resource type="PackedScene" uid="uid://twfrcsxrw5y8" path="res://banana.fbx" id="17_rkyvc"]
 [ext_resource type="PackedScene" uid="uid://pb5ufp2tggp0" path="res://tomate.fbx" id="18_yd1wa"]
 [ext_resource type="PackedScene" uid="uid://c1xatsfflls7" path="res://lettuce.fbx" id="19_fn82o"]
@@ -71,7 +71,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13970828, 2.2938976, -2.09
 [node name="ProduceShelf" parent="." unique_id=622343126 instance=ExtResource("2_7axlq")]
 transform = Transform3D(-0.414237, 0, 34.997547, 0, 35, 0, -34.997547, 0, -0.414237, 10.047881, 0.026551783, -3.3796675)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="ProduceShelf/Box006" parent_id_path=PackedInt32Array(622343126, 1591253093) index="0" unique_id=445312147]
+[node name="StaticBody3D" type="StaticBody3D" parent="ProduceShelf/Box006" parent_id_path=PackedInt32Array(622343126, 1529181552) index="0" unique_id=445312147]
 transform = Transform3D(1.0000002, -2.7939677e-09, 0, 2.7939677e-09, 1.0000002, 0, 0, 0, 1, 0, 0, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ProduceShelf/Box006/StaticBody3D" unique_id=349565655]
@@ -81,7 +81,7 @@ shape = SubResource("ConcavePolygonShape3D_ob4cx")
 [node name="ProduceShelf2" parent="." unique_id=1967855149 instance=ExtResource("2_7axlq")]
 transform = Transform3D(-0.414237, 0, 34.997547, 0, 35, 0, -34.997547, 0, -0.414237, 10.047881, 0.026551783, -11.142334)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="ProduceShelf2/Box006" parent_id_path=PackedInt32Array(1967855149, 1591253093) index="0" unique_id=1027338828]
+[node name="StaticBody3D" type="StaticBody3D" parent="ProduceShelf2/Box006" parent_id_path=PackedInt32Array(1967855149, 1529181552) index="0" unique_id=1027338828]
 transform = Transform3D(1.0000002, -2.7939677e-09, 0, 2.7939677e-09, 1.0000002, 0, 0, 0, 1, 0, 0, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ProduceShelf2/Box006/StaticBody3D" unique_id=161271660]
@@ -91,7 +91,7 @@ shape = SubResource("ConcavePolygonShape3D_ob4cx")
 [node name="ProduceShelf3" parent="." unique_id=2074390207 instance=ExtResource("2_7axlq")]
 transform = Transform3D(-0.414237, 0, 34.997547, 0, 35, 0, -34.997547, 0, -0.414237, 10.047881, 0.026551783, -19.28237)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="ProduceShelf3/Box006" parent_id_path=PackedInt32Array(2074390207, 1591253093) index="0" unique_id=257214425]
+[node name="StaticBody3D" type="StaticBody3D" parent="ProduceShelf3/Box006" parent_id_path=PackedInt32Array(2074390207, 1529181552) index="0" unique_id=257214425]
 transform = Transform3D(1.0000002, -2.7939677e-09, 0, 2.7939677e-09, 1.0000002, 0, 0, 0, 1, 0, 0, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ProduceShelf3/Box006/StaticBody3D" unique_id=543088342]
@@ -101,7 +101,7 @@ shape = SubResource("ConcavePolygonShape3D_ob4cx")
 [node name="ProduceShelf4" parent="." unique_id=1204606312 instance=ExtResource("2_7axlq")]
 transform = Transform3D(-0.414237, 0, 34.997547, 0, 35, 0, -34.997547, 0, -0.414237, 10.047881, 0.026551783, 4.1570034)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="ProduceShelf4/Box006" parent_id_path=PackedInt32Array(1204606312, 1591253093) index="0" unique_id=160563347]
+[node name="StaticBody3D" type="StaticBody3D" parent="ProduceShelf4/Box006" parent_id_path=PackedInt32Array(1204606312, 1529181552) index="0" unique_id=160563347]
 transform = Transform3D(1.0000002, -2.7939677e-09, 0, 2.7939677e-09, 1.0000002, 0, 0, 0, 1, 0, 0, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ProduceShelf4/Box006/StaticBody3D" unique_id=146422424]
@@ -111,7 +111,7 @@ shape = SubResource("ConcavePolygonShape3D_ob4cx")
 [node name="ProduceShelf5" parent="." unique_id=1184983329 instance=ExtResource("2_7axlq")]
 transform = Transform3D(-0.414237, 0, 34.997547, 0, 35, 0, -34.997547, 0, -0.414237, 10.047881, 0.026551783, 11.866758)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="ProduceShelf5/Box006" parent_id_path=PackedInt32Array(1184983329, 1591253093) index="0" unique_id=1156788314]
+[node name="StaticBody3D" type="StaticBody3D" parent="ProduceShelf5/Box006" parent_id_path=PackedInt32Array(1184983329, 1529181552) index="0" unique_id=1156788314]
 transform = Transform3D(1.0000002, -2.7939677e-09, 0, 2.7939677e-09, 1.0000002, 0, 0, 0, 1, 0, 0, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ProduceShelf5/Box006/StaticBody3D" unique_id=1331424126]
@@ -152,7 +152,7 @@ transform = Transform3D(-0.38977927, 0.9182626, 0.06975647, 0.92050487, 0.390731
 transform = Transform3D(6.8349996, 2.02097e-07, -1.4901161e-08, -2.7567148e-07, 6.8349996, 5.9604645e-08, 1.4901161e-08, -5.9604645e-08, 6.8349996, -0.006860733, 0.10060978, 0.0008792877)
 
 [node name="chocolate2" parent="ChocolateRigidBody" unique_id=1774730871 instance=ExtResource("6_vt515")]
-transform = Transform3D(6.8349986, 4.4051558e-07, -4.4703484e-08, -7.5250864e-07, 6.834999, 1.1920929e-07, 1.4901161e-08, -8.940697e-08, 6.8349986, 0.563226, -1.2424302, 20.865929)
+transform = Transform3D(6.834997, 4.4051558e-07, -7.4505806e-08, -9.899959e-07, 6.834999, 1.7881393e-07, 2.9802322e-08, -8.940697e-08, 6.8349977, 0.563226, -1.2424302, 20.865929)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ChocolateRigidBody" unique_id=2080771530]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.053256035, 0.018093824, 0.033667564)

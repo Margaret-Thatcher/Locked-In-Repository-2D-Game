@@ -1,26 +1,24 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://ujvrlbdyg6dg"]
 
-[ext_resource type="Script" path="res://item.gd" id="1_item"]
+[ext_resource type="Script" uid="uid://ffxamq18pauu" path="res://item.gd" id="1_item"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_item"]
 radius = 2.5
 
-[node name="Item" type="Area3D"]
+[node name="Item" type="Area3D" unique_id=200133574]
 script = ExtResource("1_item")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1426671025]
 shape = SubResource("SphereShape3D_item")
 
-[node name="Label3D" type="Label3D" parent="."]
+[node name="Label3D" type="Label3D" parent="." unique_id=1919527142]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 pixel_size = 0.01
 billboard = 1
 no_depth_test = true
 modulate = Color(1, 0.9, 0.2, 1)
-outline_modulate = Color(0, 0, 0, 1)
 text = "Item"
 font_size = 48
-outline_size = 12
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]

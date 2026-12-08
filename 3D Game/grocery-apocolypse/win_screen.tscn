@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://biujdetidiubg" path="res://win_screen.gd" id="1_screen"]
 [ext_resource type="FontFile" uid="uid://c0p2qr4ao1m7v" path="res://AikoMatcha-3aOeZ.ttf" id="2_wmwda"]
+[ext_resource type="Texture2D" uid="uid://0h8pxrcoeunr" path="res://2DAssets/YouWin.png" id="3_l5t5q"]
 
 [node name="Screen" type="Control" unique_id=1608246674]
 layout_mode = 3
@@ -46,7 +47,13 @@ autowrap_mode = 3
 custom_minimum_size = Vector2(300, 60)
 layout_mode = 2
 size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_wmwda")
 theme_override_font_sizes/font_size = 32
 text = "Play Again"
+
+[node name="YouWin" type="Sprite2D" parent="." unique_id=1811348034]
+position = Vector2(597.255, 170)
+scale = Vector2(0.14599608, 0.1459961)
+texture = ExtResource("3_l5t5q")
 
 [connection signal="button_down" from="CenterContainer/VBoxContainer/Button" to="." method="_on_button_button_down"]
