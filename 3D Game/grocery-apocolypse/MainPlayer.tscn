@@ -1,6 +1,12 @@
 [gd_scene format=3 uid="uid://bewatfoy2qavl"]
 
 [ext_resource type="Script" uid="uid://cdq4myvq76hhn" path="res://character_body_3d.gd" id="1_0eec5"]
+[ext_resource type="PackedScene" uid="uid://763jshsggfbx" path="res://shopping_cart_model/shopping cart.gltf" id="2_y6rpq"]
+[ext_resource type="Script" uid="uid://dpy0ddke5rswn" path="res://cart_items.gd" id="3_xj6ya"]
+[ext_resource type="PackedScene" uid="uid://b2gasyv6tq7n1" path="res://apple.fbx" id="4_ps4r8"]
+[ext_resource type="PackedScene" uid="uid://evtpjc52birm" path="res://Bread.fbx" id="5_utase"]
+[ext_resource type="PackedScene" uid="uid://dw4nacsnm7egc" path="res://chocolate.fbx" id="6_44v5o"]
+[ext_resource type="PackedScene" uid="uid://d2q55bdbgpa4c" path="res://IceCream.fbx" id="7_c3nvr"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_y6rpq"]
 
@@ -18,6 +24,28 @@ shape = SubResource("CapsuleShape3D_y6rpq")
 
 [node name="Camera3D" type="Camera3D" parent="CharacterBody3D/Head" unique_id=377299803]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4302446, 0.013551235)
+
+[node name="ShoppingCart" parent="CharacterBody3D/Head" unique_id=1061309883 instance=ExtResource("2_y6rpq")]
+transform = Transform3D(-0.1, 0, -8.742278e-09, 0, 0.1, 0, 8.742278e-09, 0, -0.1, 0, 0, -1.4)
+
+[node name="CartItems" type="Node3D" parent="CharacterBody3D/Head/ShoppingCart" unique_id=423778474]
+script = ExtResource("3_xj6ya")
+apple_model = ExtResource("4_ps4r8")
+bread_model = ExtResource("5_utase")
+chocolate_model = ExtResource("6_44v5o")
+ice_cream_model = ExtResource("7_c3nvr")
+
+[node name="AppleSlot" type="Marker3D" parent="CharacterBody3D/Head/ShoppingCart/CartItems" unique_id=220251207]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5495089, 0.96778274, 4.3715687)
+
+[node name="BreadSlot" type="Marker3D" parent="CharacterBody3D/Head/ShoppingCart/CartItems" unique_id=1070364795]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.810329, 0.683406, -2.9137535)
+
+[node name="ChocolateSlot" type="Marker3D" parent="CharacterBody3D/Head/ShoppingCart/CartItems" unique_id=983055592]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.62981635, 1.0202855, -2.953576)
+
+[node name="IceCreamSlot" type="Marker3D" parent="CharacterBody3D/Head/ShoppingCart/CartItems" unique_id=780727341]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.673964, 1.525274, -3.2393742)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D" unique_id=111346106]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.641328, 0)

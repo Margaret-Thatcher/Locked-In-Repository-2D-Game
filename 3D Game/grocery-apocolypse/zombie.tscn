@@ -1,20 +1,15 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://ddeo0jr5a1xdm"]
 
-[ext_resource type="Script" path="res://zombie.gd" id="1_zombie"]
-[ext_resource type="PackedScene" path="res://Base Humanoid Mesh/Humanoid.fbx" id="2_model"]
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_skin"]
-albedo_color = Color(0.4, 0.6, 0.35, 1)
+[ext_resource type="Script" uid="uid://cybke2erqvj5w" path="res://zombie.gd" id="1_zombie"]
+[ext_resource type="PackedScene" uid="uid://b56xqgc8x4qb8" path="res://Base Humanoid Mesh/Humanoid.fbx" id="2_model"]
+[ext_resource type="PackedScene" uid="uid://c143ashp1pyyb" path="res://pixellabs-zombie-3403.glb" id="3_jmu02"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
 radius = 0.45
 height = 1.8
 
-[sub_resource type="SphereShape3D" id="SphereShape3D_vision"]
-radius = 10.0
-
-[sub_resource type="SphereShape3D" id="SphereShape3D_hit"]
-radius = 1.1
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_skin"]
+albedo_color = Color(0.4, 0.6, 0.35, 1)
 
 [sub_resource type="Animation" id="Animation_walk"]
 resource_name = "walk"
@@ -62,37 +57,43 @@ _data = {
 &"walk": SubResource("Animation_walk")
 }
 
-[node name="Zombie" type="CharacterBody3D"]
+[sub_resource type="SphereShape3D" id="SphereShape3D_vision"]
+radius = 10.0
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_hit"]
+radius = 1.1
+
+[node name="Zombie" type="CharacterBody3D" unique_id=1464161323]
 script = ExtResource("1_zombie")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1398396825]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
 shape = SubResource("CapsuleShape3D_body")
 
-[node name="Model" parent="." instance=ExtResource("2_model")]
+[node name="Model" parent="." unique_id=2071003969 instance=ExtResource("2_model")]
 
-[node name="HumanoidBase_NotOverlapping" parent="Model" index="0"]
+[node name="convert" parent="Model" unique_id=1755055133 instance=ExtResource("3_jmu02")]
+
+[node name="HumanoidBase_NotOverlapping" parent="Model" index="1" unique_id=485415171]
 material_override = SubResource("StandardMaterial3D_skin")
 
-[node name="HumanoidBase_Overlapping" parent="Model" index="1"]
+[node name="HumanoidBase_Overlapping" parent="Model" index="2" unique_id=71233763]
 visible = false
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_zombie")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1366352270]
+libraries/ = SubResource("AnimationLibrary_zombie")
 
-[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1997102453]
 
-[node name="Vision" type="Area3D" parent="."]
+[node name="Vision" type="Area3D" parent="." unique_id=1479790132]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Vision"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Vision" unique_id=851674332]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
 shape = SubResource("SphereShape3D_vision")
 
-[node name="Hitbox" type="Area3D" parent="."]
+[node name="Hitbox" type="Area3D" parent="." unique_id=1232828237]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox" unique_id=759644751]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
 shape = SubResource("SphereShape3D_hit")
 

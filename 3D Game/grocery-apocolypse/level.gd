@@ -10,7 +10,7 @@ var last_target = null
 @export var hold_time = 1.0
 
 @onready var player = $NavigationRegion3D/Store/MainPlayer/CharacterBody3D
-
+@onready var cart_items = player.get_node("Head/ShoppingCart/CartItems")
 
 func _ready():
 	player.add_to_group("player")
@@ -62,6 +62,7 @@ func collect(item_name):
 	if item_name in shopping_list and not item_name in collected:
 		collected.append(item_name)
 		update_list()
+		cart_items.add_item(item_name)
 		# hide the name tags of any other copy of the same item
 		for item in get_tree().get_nodes_in_group("items"):
 			if item.item_name == item_name:

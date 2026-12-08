@@ -91,6 +91,10 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = 4.0
+offset_bottom = 3.0
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -101,22 +105,27 @@ theme_override_constants/separation = 20
 
 [node name="Heading" type="Label" parent="HowToPlay/VBoxContainer" unique_id=1451472535]
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_k1na2")
 theme_override_font_sizes/font_size = 48
 text = "How to Play"
 horizontal_alignment = 1
 
 [node name="Text" type="Label" parent="HowToPlay/VBoxContainer" unique_id=396405043]
+custom_minimum_size = Vector2(200, 200)
 layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_k1na2")
 theme_override_font_sizes/font_size = 24
-text = "The store is full of zombies and you only came for a few things.
+text = "You came to the grocery store for a few items but the store is full of zombies!
 
-WASD to move, Shift to sprint, Space to jump, mouse to look.
-Esc lets go of the mouse.
+Press WASD to move, SHIFT to sprint, SPACE to jump, and control mouse to look.
+ESC lets go of the mouse.
 
-Walk up close to an item on your shopping list and hold E until the ring fills to collect it. The yellow names show where they are.
-Once you have everything, go to the register.
+Walk close up to an item on your shopping list and hold E until the ring fills to collect it. The yellow labels show where they are.
+Once you have everything on the list, go to the register to check out and you win.
 
-Zombies are slow, but they chase you when they see you and never stop. Keep moving and avoid dead ends. If one touches you, you lose."
+Zombies are slow, but they chase you when they see you. Keep moving and avoid dead ends. If one touches you, you lose."
 horizontal_alignment = 1
 autowrap_mode = 3
 
@@ -124,6 +133,7 @@ autowrap_mode = 3
 custom_minimum_size = Vector2(300, 60)
 layout_mode = 2
 size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_k1na2")
 theme_override_font_sizes/font_size = 32
 text = "Back"
 
