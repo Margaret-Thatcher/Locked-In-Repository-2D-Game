@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b2gasyv6tq7n1"
-path="res://.godot/imported/Apple.fbx-a4e047131face72eb0238a6ccf828ea1.scn"
+path="res://.godot/imported/apple.fbx-14872db76ba0be173da52ecacab50877.scn"
 
 [deps]
 
-source_file="res://Apple.fbx"
-dest_files=["res://.godot/imported/Apple.fbx-a4e047131face72eb0238a6ccf828ea1.scn"]
+source_file="res://apple.fbx"
+dest_files=["res://.godot/imported/apple.fbx-14872db76ba0be173da52ecacab50877.scn"]
 
 [params]
 

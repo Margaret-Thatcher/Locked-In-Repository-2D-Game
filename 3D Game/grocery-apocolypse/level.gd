@@ -5,15 +5,12 @@ var collected = []
 var finished = false
 var hold = 0.0
 var last_target = null
-var hits = 0
-var max_hits = 3
 
 # seconds the player has to hold E to collect an item
 @export var hold_time = 1.0
 
 @onready var player = $NavigationRegion3D/Store/MainPlayer/CharacterBody3D
 @onready var cart_items = player.get_node("Head/ShoppingCart/CartItems")
-@onready var list_paper = player.get_node("Head/ListPaper")
 
 func _ready():
 	player.add_to_group("player")
@@ -82,7 +79,6 @@ func update_list():
 		else:
 			text += "[ ] " + item + "\n"
 	$HUD/ListLabel.text = text
-	list_paper.text = text
 
 
 func all_collected():
@@ -113,16 +109,6 @@ func win():
 	finished = true
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	get_tree().call_deferred("change_scene_to_file", "res://win_screen.tscn")
-
-
-func hurt():
-	if finished:
-		return
-	hits += 1
-	if hits >= max_hits:
-		lose()
-	else:
-		show_message("A zombie hit you! " + str(max_hits - hits) + " hits left")
 
 
 func lose():

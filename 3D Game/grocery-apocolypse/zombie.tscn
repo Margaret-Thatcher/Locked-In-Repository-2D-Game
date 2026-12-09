@@ -76,7 +76,6 @@ shape = SubResource("CapsuleShape3D_body")
 
 [node name="HumanoidBase_NotOverlapping" parent="Model" index="1" unique_id=485415171]
 material_override = SubResource("StandardMaterial3D_skin")
-visible = false
 
 [node name="HumanoidBase_Overlapping" parent="Model" index="2" unique_id=71233763]
 visible = false
@@ -101,6 +100,5 @@ shape = SubResource("SphereShape3D_hit")
 [connection signal="body_entered" from="Vision" to="." method="_on_vision_body_entered"]
 [connection signal="body_exited" from="Vision" to="." method="_on_vision_body_exited"]
 [connection signal="body_entered" from="Hitbox" to="." method="_on_hitbox_body_entered"]
-[connection signal="body_exited" from="Hitbox" to="." method="_on_hitbox_body_exited"]
 
 [editable path="Model"]
