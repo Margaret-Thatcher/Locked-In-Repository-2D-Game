@@ -63,6 +63,7 @@ sprint={
 [physics]
 
 3d/physics_engine="Jolt Physics"
+3d/default_gravity=12.847999999999999
 
 [rendering]
 

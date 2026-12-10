@@ -3,7 +3,7 @@ extends CharacterBody3D
 
 const SPEED = 5.0
 const SPRINT_SPEED = 7.0
-const JUMP_VELOCITY = 3
+const JUMP_VELOCITY = 6
 const BOB_FREQ = 3
 const BOB_AMP = 0.05
 #for head bobble
@@ -12,7 +12,6 @@ const BOB_AMP = 0.05
 @onready var head: Node3D = $Head
 @onready var camera: Camera3D = $Head/Camera3D
 #for head bobble
-@onready var ShoppingCartSound = $ShoppingCartSound
 var bob_time = 0.0
 var head_start_y = 0.0
 #for head bobble
@@ -50,16 +49,11 @@ func _unhandled_input(event: InputEvent) -> void:
 		)
 
 func _physics_process(delta: float) -> void:
-	# Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 
-	# Handle jump.
 	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
 		velocity.y = JUMP_VELOCITY
-
-	# Get the input direction and handle the movement/deceleration.
-	# As good practice, you should replace UI actions with custom gameplay actions.
 	var input_dir := Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
 	var direction := (transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
 	var current_speed = SPEED

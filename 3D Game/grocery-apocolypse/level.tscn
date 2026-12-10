@@ -1,34 +1,60 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://c60nlsx61a2mb"]
 
-[ext_resource type="Script" path="res://level.gd" id="1_level"]
-[ext_resource type="PackedScene" path="res://base environment.tscn" id="2_store"]
+[ext_resource type="Script" uid="uid://dyufrvv8lldn6" path="res://level.gd" id="1_level"]
+[ext_resource type="PackedScene" uid="uid://c8ftwwau5l7dk" path="res://base environment.tscn" id="2_store"]
 [ext_resource type="PackedScene" path="res://register.tscn" id="3_register"]
-[ext_resource type="PackedScene" path="res://item.tscn" id="4_item"]
-[ext_resource type="PackedScene" path="res://zombie.tscn" id="5_zombie"]
+[ext_resource type="PackedScene" uid="uid://ujvrlbdyg6dg" path="res://item.tscn" id="4_item"]
+[ext_resource type="PackedScene" uid="uid://ddeo0jr5a1xdm" path="res://zombie.tscn" id="5_zombie"]
 [ext_resource type="NavigationMesh" path="res://store_navmesh.res" id="6_nav"]
-
-[ext_resource type="PackedScene" path="res://Juice.fbx" id="10_Juice"]
-[ext_resource type="PackedScene" path="res://Pasta.fbx" id="11_Pasta"]
-[ext_resource type="PackedScene" path="res://Eggs.fbx" id="12_Eggs"]
-[ext_resource type="PackedScene" path="res://meat.fbx" id="13_meat"]
-[ext_resource type="PackedScene" path="res://fish.fbx" id="14_fish"]
-[ext_resource type="PackedScene" path="res://Milk.fbx" id="15_Milk"]
-[ext_resource type="PackedScene" path="res://cheese.fbx" id="16_cheese"]
-[ext_resource type="PackedScene" path="res://Soap.fbx" id="17_Soap"]
-[ext_resource type="PackedScene" path="res://ChickenLeg.fbx" id="18_ChickenLeg"]
-[ext_resource type="PackedScene" path="res://banana.fbx" id="19_banana"]
-[ext_resource type="PackedScene" path="res://grapes.fbx" id="20_grapes"]
-[ext_resource type="PackedScene" path="res://tomate.fbx" id="21_tomate"]
-[ext_resource type="PackedScene" path="res://lettuce.fbx" id="22_lettuce"]
-
+[ext_resource type="PackedScene" uid="uid://hx7iuq1ly8xr" path="res://Juice.fbx" id="10_Juice"]
+[ext_resource type="PackedScene" uid="uid://cio7xsnnhpwmv" path="res://Pasta.fbx" id="11_Pasta"]
+[ext_resource type="PackedScene" uid="uid://qrafgpvhpa80" path="res://Eggs.fbx" id="12_Eggs"]
+[ext_resource type="PackedScene" uid="uid://bpvp5soj6l1dd" path="res://meat.fbx" id="13_meat"]
+[ext_resource type="PackedScene" uid="uid://bp1tfl5a1bt20" path="res://fish.fbx" id="14_fish"]
+[ext_resource type="PackedScene" uid="uid://gla6lqadmm52" path="res://Milk.fbx" id="15_Milk"]
+[ext_resource type="PackedScene" uid="uid://bwg5qhpokkpwa" path="res://cheese.fbx" id="16_cheese"]
+[ext_resource type="PackedScene" uid="uid://btsrx5qfr44u2" path="res://Soap.fbx" id="17_Soap"]
+[ext_resource type="PackedScene" uid="uid://da7re1qwgabhy" path="res://ChickenLeg.fbx" id="18_ChickenLeg"]
+[ext_resource type="PackedScene" uid="uid://twfrcsxrw5y8" path="res://banana.fbx" id="19_banana"]
+[ext_resource type="PackedScene" uid="uid://ciogctj1xhpkr" path="res://grapes.fbx" id="20_grapes"]
+[ext_resource type="PackedScene" uid="uid://pb5ufp2tggp0" path="res://tomate.fbx" id="21_tomate"]
+[ext_resource type="PackedScene" uid="uid://c1xatsfflls7" path="res://lettuce.fbx" id="22_lettuce"]
 [ext_resource type="PackedScene" path="res://hanging_light.tscn" id="90_hlight"]
-[ext_resource type="Texture2D" path="res://Blue Walls/blue_plaster_wall_diff_4k.jpg" id="91_plaster"]
+[ext_resource type="Texture2D" uid="uid://celkg6efjlmfg" path="res://Blue Walls/blue_plaster_wall_diff_4k.jpg" id="91_plaster"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_wall"]
+albedo_color = Color(0.90030324, 1.0455631, 1.1115903, 1)
+albedo_texture = ExtResource("91_plaster")
+metallic = 0.78
+uv1_scale = Vector3(0.25, 0.25, 0.25)
+uv1_triplanar = true
+uv1_world_triplanar = true
+disable_receive_shadows = true
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ns"]
-size = Vector3(84.1, 6.5, 2)
+size = Vector3(84.1, 14.000916, 2)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ew"]
-size = Vector3(2, 6.5, 58.5)
+size = Vector3(2, 13.420837, 58.5)
+
+[sub_resource type="StandardMaterial3D" id="Mat_roof"]
+albedo_color = Color(0.95, 0.93, 0.88, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_box"]
+content_margin_left = 18.0
+content_margin_top = 12.0
+content_margin_right = 26.0
+content_margin_bottom = 12.0
+bg_color = Color(0.05, 0.07, 0.1, 0.6)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 0.3)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_right = 18
+corner_radius_bottom_left = 18
 
 [sub_resource type="Gradient" id="Gradient_ring"]
 offsets = PackedFloat32Array(0, 0.76, 0.8, 0.96, 1)
@@ -42,1146 +68,1103 @@ fill = 1
 fill_from = Vector2(0.5, 0.5)
 fill_to = Vector2(1, 0.5)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_box"]
-bg_color = Color(0.05, 0.07, 0.1, 0.6)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(1, 1, 1, 0.3)
-corner_radius_top_left = 18
-corner_radius_top_right = 18
-corner_radius_bottom_right = 18
-corner_radius_bottom_left = 18
-content_margin_left = 18.0
-content_margin_top = 12.0
-content_margin_right = 26.0
-content_margin_bottom = 12.0
-
-[sub_resource type="StandardMaterial3D" id="Mat_wall"]
-albedo_color = Color(1, 1, 1, 1)
-albedo_texture = ExtResource("91_plaster")
-roughness = 1.0
-uv1_scale = Vector3(0.25, 0.25, 0.25)
-uv1_triplanar = true
-uv1_world_triplanar = true
-
-[sub_resource type="StandardMaterial3D" id="Mat_roof"]
-albedo_color = Color(0.95, 0.93, 0.88, 1)
-roughness = 1.0
-
-[sub_resource type="Environment" id="Env_warm"]
-background_mode = 1
-background_color = Color(0.05, 0.04, 0.03, 1)
-ambient_light_source = 2
-ambient_light_color = Color(1, 0.92, 0.8, 1)
-ambient_light_energy = 0.5
-
-[node name="Level" type="Node3D"]
+[node name="Level" type="Node3D" unique_id=1131840314]
 script = ExtResource("1_level")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=883775926]
 navigation_mesh = ExtResource("6_nav")
 
-[node name="Store" parent="NavigationRegion3D" instance=ExtResource("2_store")]
+[node name="Store" parent="NavigationRegion3D" unique_id=1358444497 instance=ExtResource("2_store")]
 
-[node name="DirectionalLight3D" parent="NavigationRegion3D/Store" index="0"]
-light_color = Color(1, 0.82, 0.62, 1)
-light_energy = 0.35
-shadow_enabled = false
-
-[node name="WorldEnvironment" parent="NavigationRegion3D/Store" index="1"]
-environment = SubResource("Env_warm")
-
-[node name="Register" parent="NavigationRegion3D" instance=ExtResource("3_register")]
+[node name="Register" parent="NavigationRegion3D" unique_id=99933991 instance=ExtResource("3_register")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.243, 12)
 
-[node name="Barriers" type="Node3D" parent="."]
+[node name="Barriers" type="Node3D" parent="." unique_id=910358365]
 
-[node name="North" type="StaticBody3D" parent="Barriers"]
+[node name="North" type="StaticBody3D" parent="Barriers" unique_id=997495442]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.85, 2.25, -36.7)
 
-[node name="Wall" type="CSGBox3D" parent="Barriers/North"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, 0)
-size = Vector3(84.1, 6.2, 2)
+[node name="Wall" type="CSGBox3D" parent="Barriers/North" unique_id=2004702861]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3539553, 0)
+size = Vector3(84.1, 11.207911, 2)
 material = SubResource("Mat_wall")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Barriers/North"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Barriers/North" unique_id=1201703653]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1665344, 0)
 shape = SubResource("BoxShape3D_ns")
 
-[node name="South" type="StaticBody3D" parent="Barriers"]
+[node name="South" type="StaticBody3D" parent="Barriers" unique_id=1260293048]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.85, 2.25, 19.8)
 
-[node name="Wall" type="CSGBox3D" parent="Barriers/South"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, 0)
-size = Vector3(84.1, 6.2, 2)
+[node name="Wall" type="CSGBox3D" parent="Barriers/South" unique_id=682542995]
+transform = Transform3D(2.075, 0, 0, 0, 2.075, 0, 0, 0, 2.075, 0, 2.318616, 0)
+size = Vector3(84.1, 11.137232, 2)
 material = SubResource("Mat_wall")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Barriers/South"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Barriers/South" unique_id=785625245]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5839233, 0)
 shape = SubResource("BoxShape3D_ns")
 
-[node name="West" type="StaticBody3D" parent="Barriers"]
+[node name="West" type="StaticBody3D" parent="Barriers" unique_id=51758748]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -60.9, 2.25, -8.45)
 
-[node name="Wall" type="CSGBox3D" parent="Barriers/West"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, 0)
-size = Vector3(2, 6.2, 58.5)
+[node name="Wall" type="CSGBox3D" parent="Barriers/West" unique_id=470826539]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.369275, 0)
+size = Vector3(2, 11.23855, 58.5)
 material = SubResource("Mat_wall")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Barriers/West"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Barriers/West" unique_id=351740642]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.343689, 0)
 shape = SubResource("BoxShape3D_ew")
 
-[node name="East" type="StaticBody3D" parent="Barriers"]
+[node name="East" type="StaticBody3D" parent="Barriers" unique_id=975027832]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.2, 2.25, -8.45)
 
-[node name="Wall" type="CSGBox3D" parent="Barriers/East"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, 0)
-size = Vector3(2, 6.2, 58.5)
+[node name="Wall" type="CSGBox3D" parent="Barriers/East" unique_id=738816954]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2140017, 0)
+size = Vector3(2, 10.928003, 58.5)
 material = SubResource("Mat_wall")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Barriers/East"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Barriers/East" unique_id=1904037272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1167297, 0)
 shape = SubResource("BoxShape3D_ew")
 
-[node name="Stock" type="Node3D" parent="."]
+[node name="Stock" type="Node3D" parent="." unique_id=2116455316]
 
-[node name="Milk0" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk0" parent="Stock" unique_id=237067469 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -7.74, 2.77, -3)
 
-[node name="Juice1" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice1" parent="Stock" unique_id=737000009 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -7.74, 1.129, -3)
 
-[node name="Pasta2" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta2" parent="Stock" unique_id=745659277 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -7.74, 2.837, 1)
 
-[node name="cheese3" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese3" parent="Stock" unique_id=1846654961 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -7.74, 0.74, 1)
 
-[node name="Eggs4" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs4" parent="Stock" unique_id=266447143 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -7.74, 2.779, 5)
 
-[node name="Soap5" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap5" parent="Stock" unique_id=2064738017 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -7.74, 0.74, 5)
 
-[node name="ChickenLeg6" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg6" parent="Stock" unique_id=1582471254 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -7.74, 2.77, 9)
 
-[node name="fish7" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish7" parent="Stock" unique_id=1773633141 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -7.74, 1.08, 9)
 
-[node name="meat8" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat8" parent="Stock" unique_id=122764348 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -7.74, 2.79, -23.9)
 
-[node name="Milk9" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk9" parent="Stock" unique_id=2093447862 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -7.74, 0.74, -23.9)
 
-[node name="Juice10" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice10" parent="Stock" unique_id=710646626 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -7.74, 3.159, -19.9)
 
-[node name="Pasta11" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta11" parent="Stock" unique_id=50307437 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -7.74, 0.807, -19.9)
 
-[node name="cheese12" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese12" parent="Stock" unique_id=430813285 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -7.74, 2.77, -15.9)
 
-[node name="Eggs13" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs13" parent="Stock" unique_id=1717216609 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -7.74, 0.749, -15.9)
 
-[node name="Soap14" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap14" parent="Stock" unique_id=1835191396 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -7.74, 2.77, -11.9)
 
-[node name="ChickenLeg15" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg15" parent="Stock" unique_id=1248231532 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -7.74, 0.74, -11.9)
 
-[node name="fish16" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish16" parent="Stock" unique_id=2000416352 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -5.88, 3.11, -3)
 
-[node name="meat17" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat17" parent="Stock" unique_id=1997156746 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -5.88, 0.76, -3)
 
-[node name="Milk18" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk18" parent="Stock" unique_id=2031843266 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -5.88, 2.77, 1)
 
-[node name="Juice19" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice19" parent="Stock" unique_id=34757627 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -5.88, 1.129, 1)
 
-[node name="Pasta20" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta20" parent="Stock" unique_id=1265423368 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -5.88, 2.837, 5)
 
-[node name="cheese21" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese21" parent="Stock" unique_id=2004952142 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -5.88, 0.74, 5)
 
-[node name="Eggs22" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs22" parent="Stock" unique_id=1178567194 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -5.88, 2.779, 9)
 
-[node name="Soap23" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap23" parent="Stock" unique_id=218125764 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -5.88, 0.74, 9)
 
-[node name="ChickenLeg24" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg24" parent="Stock" unique_id=234325727 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -5.88, 2.77, -23.9)
 
-[node name="fish25" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish25" parent="Stock" unique_id=408452154 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -5.88, 1.08, -23.9)
 
-[node name="meat26" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat26" parent="Stock" unique_id=1375994122 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -5.88, 2.79, -19.9)
 
-[node name="Milk27" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk27" parent="Stock" unique_id=725531432 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -5.88, 0.74, -19.9)
 
-[node name="Juice28" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice28" parent="Stock" unique_id=1442070752 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -5.88, 3.159, -15.9)
 
-[node name="Pasta29" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta29" parent="Stock" unique_id=40770876 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -5.88, 0.807, -15.9)
 
-[node name="cheese30" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese30" parent="Stock" unique_id=908904805 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -5.88, 2.77, -11.9)
 
-[node name="Eggs31" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs31" parent="Stock" unique_id=733634708 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -5.88, 0.749, -11.9)
 
-[node name="Soap32" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap32" parent="Stock" unique_id=1395911405 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -19.12, 2.77, -3)
 
-[node name="ChickenLeg33" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg33" parent="Stock" unique_id=380315156 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -19.12, 0.74, -3)
 
-[node name="fish34" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish34" parent="Stock" unique_id=2091341300 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -19.12, 3.11, 1)
 
-[node name="meat35" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat35" parent="Stock" unique_id=674071738 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -19.12, 0.76, 1)
 
-[node name="Milk36" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk36" parent="Stock" unique_id=85573622 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -19.12, 2.77, 5)
 
-[node name="Juice37" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice37" parent="Stock" unique_id=36145043 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -19.12, 1.129, 5)
 
-[node name="Pasta38" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta38" parent="Stock" unique_id=1424675328 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -19.12, 2.837, 9)
 
-[node name="cheese39" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese39" parent="Stock" unique_id=34018834 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -19.12, 0.74, 9)
 
-[node name="Eggs40" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs40" parent="Stock" unique_id=1523876026 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -19.12, 2.779, -23.9)
 
-[node name="Soap41" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap41" parent="Stock" unique_id=1209508223 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -19.12, 0.74, -23.9)
 
-[node name="ChickenLeg42" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg42" parent="Stock" unique_id=896137485 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -19.12, 2.77, -19.9)
 
-[node name="fish43" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish43" parent="Stock" unique_id=1886723966 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -19.12, 1.08, -19.9)
 
-[node name="meat44" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat44" parent="Stock" unique_id=307024292 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -19.12, 2.79, -15.9)
 
-[node name="Milk45" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk45" parent="Stock" unique_id=1558996541 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -19.12, 0.74, -15.9)
 
-[node name="Juice46" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice46" parent="Stock" unique_id=1531983463 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -19.12, 3.159, -11.9)
 
-[node name="Pasta47" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta47" parent="Stock" unique_id=1686659243 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -19.12, 0.807, -11.9)
 
-[node name="cheese48" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese48" parent="Stock" unique_id=2033659216 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -17.26, 2.77, -3)
 
-[node name="Eggs49" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs49" parent="Stock" unique_id=1724137594 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -17.26, 0.749, -3)
 
-[node name="Soap50" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap50" parent="Stock" unique_id=1949480735 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -17.26, 2.77, 1)
 
-[node name="ChickenLeg51" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg51" parent="Stock" unique_id=1783272461 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -17.26, 0.74, 1)
 
-[node name="fish52" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish52" parent="Stock" unique_id=1249950461 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -17.26, 3.11, 5)
 
-[node name="meat53" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat53" parent="Stock" unique_id=46510991 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -17.26, 0.76, 5)
 
-[node name="Milk54" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk54" parent="Stock" unique_id=987769522 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -17.26, 2.77, 9)
 
-[node name="Juice55" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice55" parent="Stock" unique_id=1751695624 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -17.26, 1.129, 9)
 
-[node name="Pasta56" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta56" parent="Stock" unique_id=829199857 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -17.26, 2.837, -23.9)
 
-[node name="cheese57" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese57" parent="Stock" unique_id=36568506 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -17.26, 0.74, -23.9)
 
-[node name="Eggs58" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs58" parent="Stock" unique_id=130854655 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -17.26, 2.779, -19.9)
 
-[node name="Soap59" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap59" parent="Stock" unique_id=987721456 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -17.26, 0.74, -19.9)
 
-[node name="ChickenLeg60" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg60" parent="Stock" unique_id=30662660 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -17.26, 2.77, -15.9)
 
-[node name="fish61" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish61" parent="Stock" unique_id=1509173761 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -17.26, 1.08, -15.9)
 
-[node name="meat62" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat62" parent="Stock" unique_id=241979010 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -17.26, 2.79, -11.9)
 
-[node name="Milk63" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk63" parent="Stock" unique_id=1221554054 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -17.26, 0.74, -11.9)
 
-[node name="Juice64" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice64" parent="Stock" unique_id=688144533 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -29.24, 3.159, -3)
 
-[node name="Pasta65" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta65" parent="Stock" unique_id=1697900970 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -29.24, 0.807, -3)
 
-[node name="cheese66" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese66" parent="Stock" unique_id=1065087921 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -29.24, 2.77, 1)
 
-[node name="Eggs67" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs67" parent="Stock" unique_id=1772328339 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -29.24, 0.749, 1)
 
-[node name="Soap68" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap68" parent="Stock" unique_id=856021049 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -29.24, 2.77, 5)
 
-[node name="ChickenLeg69" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg69" parent="Stock" unique_id=535014370 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -29.24, 0.74, 5)
 
-[node name="fish70" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish70" parent="Stock" unique_id=1743547804 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -29.24, 3.11, 9)
 
-[node name="meat71" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat71" parent="Stock" unique_id=637176164 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -29.24, 0.76, 9)
 
-[node name="Milk72" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk72" parent="Stock" unique_id=220022261 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -29.24, 2.77, -23.9)
 
-[node name="Juice73" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice73" parent="Stock" unique_id=1800053937 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -29.24, 1.129, -23.9)
 
-[node name="Pasta74" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta74" parent="Stock" unique_id=1193164019 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -29.24, 2.837, -19.9)
 
-[node name="cheese75" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese75" parent="Stock" unique_id=8004155 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -29.24, 0.74, -19.9)
 
-[node name="Eggs76" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs76" parent="Stock" unique_id=949936242 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -29.24, 2.779, -15.9)
 
-[node name="Soap77" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap77" parent="Stock" unique_id=427993267 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -29.24, 0.74, -15.9)
 
-[node name="ChickenLeg78" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg78" parent="Stock" unique_id=1734271247 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -29.24, 2.77, -11.9)
 
-[node name="fish79" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish79" parent="Stock" unique_id=1578689156 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -29.24, 1.08, -11.9)
 
-[node name="meat80" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat80" parent="Stock" unique_id=1451871083 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -27.38, 2.79, -3)
 
-[node name="Milk81" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk81" parent="Stock" unique_id=1610254733 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -27.38, 0.74, -3)
 
-[node name="Juice82" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice82" parent="Stock" unique_id=1951199625 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -27.38, 3.159, 1)
 
-[node name="Pasta83" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta83" parent="Stock" unique_id=1796752873 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -27.38, 0.807, 1)
 
-[node name="cheese84" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese84" parent="Stock" unique_id=697317760 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -27.38, 2.77, 5)
 
-[node name="Eggs85" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs85" parent="Stock" unique_id=1831841357 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -27.38, 0.749, 5)
 
-[node name="Soap86" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap86" parent="Stock" unique_id=1215116230 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -27.38, 2.77, 9)
 
-[node name="ChickenLeg87" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg87" parent="Stock" unique_id=1392566511 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -27.38, 0.74, 9)
 
-[node name="fish88" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish88" parent="Stock" unique_id=1271760511 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -27.38, 3.11, -23.9)
 
-[node name="meat89" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat89" parent="Stock" unique_id=1614772437 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -27.38, 0.76, -23.9)
 
-[node name="Milk90" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk90" parent="Stock" unique_id=1437365463 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -27.38, 2.77, -19.9)
 
-[node name="Juice91" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice91" parent="Stock" unique_id=1180256145 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -27.38, 1.129, -19.9)
 
-[node name="Pasta92" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta92" parent="Stock" unique_id=313026991 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -27.38, 2.837, -15.9)
 
-[node name="cheese93" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese93" parent="Stock" unique_id=535001524 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -27.38, 0.74, -15.9)
 
-[node name="Eggs94" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs94" parent="Stock" unique_id=785475681 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -27.38, 2.779, -11.9)
 
-[node name="Soap95" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap95" parent="Stock" unique_id=1954914743 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -27.38, 0.74, -11.9)
 
-[node name="ChickenLeg96" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg96" parent="Stock" unique_id=299337003 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -39.8, 2.77, -3)
 
-[node name="fish97" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish97" parent="Stock" unique_id=650518714 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -39.8, 1.08, -3)
 
-[node name="meat98" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat98" parent="Stock" unique_id=1436647384 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -39.8, 2.79, 1)
 
-[node name="Milk99" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk99" parent="Stock" unique_id=973838633 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -39.8, 0.74, 1)
 
-[node name="Juice100" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice100" parent="Stock" unique_id=970088776 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -39.8, 3.159, 5)
 
-[node name="Pasta101" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta101" parent="Stock" unique_id=1351254816 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -39.8, 0.807, 5)
 
-[node name="cheese102" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese102" parent="Stock" unique_id=2006351802 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -39.8, 2.77, 9)
 
-[node name="Eggs103" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs103" parent="Stock" unique_id=1461787412 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -39.8, 0.749, 9)
 
-[node name="Soap104" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap104" parent="Stock" unique_id=2044635973 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -39.8, 2.77, -23.9)
 
-[node name="ChickenLeg105" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg105" parent="Stock" unique_id=158586135 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -39.8, 0.74, -23.9)
 
-[node name="fish106" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish106" parent="Stock" unique_id=362224188 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -39.8, 3.11, -19.9)
 
-[node name="meat107" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat107" parent="Stock" unique_id=1333325866 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -39.8, 0.76, -19.9)
 
-[node name="Milk108" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk108" parent="Stock" unique_id=2024479064 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -39.8, 2.77, -15.9)
 
-[node name="Juice109" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice109" parent="Stock" unique_id=251843857 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -39.8, 1.129, -15.9)
 
-[node name="Pasta110" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta110" parent="Stock" unique_id=1571110724 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -39.8, 2.837, -11.9)
 
-[node name="cheese111" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese111" parent="Stock" unique_id=1432143004 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -39.8, 0.74, -11.9)
 
-[node name="Eggs112" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs112" parent="Stock" unique_id=1523711698 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -37.94, 2.779, -3)
 
-[node name="Soap113" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap113" parent="Stock" unique_id=431021538 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -37.94, 0.74, -3)
 
-[node name="ChickenLeg114" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg114" parent="Stock" unique_id=986461035 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -37.94, 2.77, 1)
 
-[node name="fish115" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish115" parent="Stock" unique_id=2106298392 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -37.94, 1.08, 1)
 
-[node name="meat116" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat116" parent="Stock" unique_id=1125155556 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -37.94, 2.79, 5)
 
-[node name="Milk117" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk117" parent="Stock" unique_id=484774062 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -37.94, 0.74, 5)
 
-[node name="Juice118" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice118" parent="Stock" unique_id=268932178 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -37.94, 3.159, 9)
 
-[node name="Pasta119" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta119" parent="Stock" unique_id=1234804291 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -37.94, 0.807, 9)
 
-[node name="cheese120" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese120" parent="Stock" unique_id=61835050 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -37.94, 2.77, -23.9)
 
-[node name="Eggs121" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs121" parent="Stock" unique_id=251139359 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -37.94, 0.749, -23.9)
 
-[node name="Soap122" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap122" parent="Stock" unique_id=2135904534 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -37.94, 2.77, -19.9)
 
-[node name="ChickenLeg123" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg123" parent="Stock" unique_id=1748391183 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -37.94, 0.74, -19.9)
 
-[node name="fish124" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish124" parent="Stock" unique_id=44681915 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -37.94, 3.11, -15.9)
 
-[node name="meat125" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat125" parent="Stock" unique_id=1953857574 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -37.94, 0.76, -15.9)
 
-[node name="Milk126" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk126" parent="Stock" unique_id=258911421 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -37.94, 2.77, -11.9)
 
-[node name="Juice127" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice127" parent="Stock" unique_id=1459901490 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -37.94, 1.129, -11.9)
 
-[node name="lettuce128" parent="Stock" instance=ExtResource("22_lettuce")]
+[node name="lettuce128" parent="Stock" unique_id=2110287600 instance=ExtResource("22_lettuce")]
 transform = Transform3D(4.42, 0, 0, 0, 4.42, 0, 0, 0, 4.42, 9.893, 1.2765, -21.526)
 
-[node name="lettuce129" parent="Stock" instance=ExtResource("22_lettuce")]
+[node name="lettuce129" parent="Stock" unique_id=676241362 instance=ExtResource("22_lettuce")]
 transform = Transform3D(4.42, 0, 0, 0, 4.42, 0, 0, 0, 4.42, 9.893, 1.2765, -19.526)
 
-[node name="tomate130" parent="Stock" instance=ExtResource("21_tomate")]
+[node name="tomate130" parent="Stock" unique_id=1311060474 instance=ExtResource("21_tomate")]
 transform = Transform3D(26.79, 0, 0, 0, 26.79, 0, 0, 0, 26.79, 9.537, 1.2838, -13.809)
 
-[node name="tomate131" parent="Stock" instance=ExtResource("21_tomate")]
+[node name="tomate131" parent="Stock" unique_id=1951781289 instance=ExtResource("21_tomate")]
 transform = Transform3D(26.79, 0, 0, 0, 26.79, 0, 0, 0, 26.79, 9.537, 1.2838, -13.109)
 
-[node name="tomate132" parent="Stock" instance=ExtResource("21_tomate")]
+[node name="tomate132" parent="Stock" unique_id=2143832518 instance=ExtResource("21_tomate")]
 transform = Transform3D(26.79, 0, 0, 0, 26.79, 0, 0, 0, 26.79, 9.537, 1.2838, -11.709)
 
-[node name="banana133" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana133" parent="Stock" unique_id=2087037930 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 9.596, 1.456, -5.963)
 
-[node name="banana134" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana134" parent="Stock" unique_id=271082301 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 9.596, 1.456, -5.263)
 
-[node name="banana135" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana135" parent="Stock" unique_id=1881378939 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 9.596, 1.456, -3.863)
 
-[node name="banana136" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana136" parent="Stock" unique_id=1008395343 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 9.835, 1.456, 1.624)
 
-[node name="banana137" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana137" parent="Stock" unique_id=1273316174 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 9.835, 1.456, 2.324)
 
-[node name="banana138" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana138" parent="Stock" unique_id=347069012 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 9.835, 1.456, 3.724)
 
-[node name="grapes139" parent="Stock" instance=ExtResource("20_grapes")]
+[node name="grapes139" parent="Stock" unique_id=1092778343 instance=ExtResource("20_grapes")]
 transform = Transform3D(30.585, 0, 0, 0, 30.585, 0, 0, 0, 30.585, 10.083, 1.7827, 9.256)
 
-[node name="grapes140" parent="Stock" instance=ExtResource("20_grapes")]
+[node name="grapes140" parent="Stock" unique_id=1378781567 instance=ExtResource("20_grapes")]
 transform = Transform3D(30.585, 0, 0, 0, 30.585, 0, 0, 0, 30.585, 10.083, 1.7827, 7.956)
 
-[node name="Juice300" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice300" parent="Stock" unique_id=502454383 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -7.74, 1.129, -4.2)
 
-[node name="Soap301" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap301" parent="Stock" unique_id=1199987838 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -7.74, 0.74, 3)
 
-[node name="Milk302" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk302" parent="Stock" unique_id=188923 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -7.74, 1.76, -3)
 
-[node name="Eggs303" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs303" parent="Stock" unique_id=1640267547 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -7.74, 1.769, 0.6)
 
-[node name="meat304" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat304" parent="Stock" unique_id=1659171552 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -7.74, 1.78, 4.2)
 
-[node name="cheese305" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese305" parent="Stock" unique_id=467340126 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -7.74, 1.76, 7.8)
 
-[node name="fish306" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish306" parent="Stock" unique_id=1244324817 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -7.74, 3.11, -1.8)
 
-[node name="Pasta307" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta307" parent="Stock" unique_id=1754361631 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -7.74, 2.837, 6.6)
 
-[node name="ChickenLeg308" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg308" parent="Stock" unique_id=173544169 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -7.74, 0.74, -22.7)
 
-[node name="Juice309" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice309" parent="Stock" unique_id=418971005 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -7.74, 1.129, -14.3)
 
-[node name="Soap310" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap310" parent="Stock" unique_id=1680129747 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -7.74, 1.76, -23.9)
 
-[node name="Milk311" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk311" parent="Stock" unique_id=566460781 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -7.74, 1.76, -20.3)
 
-[node name="Eggs312" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs312" parent="Stock" unique_id=491793507 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -7.74, 1.769, -16.7)
 
-[node name="meat313" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat313" parent="Stock" unique_id=794112603 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -7.74, 1.78, -13.1)
 
-[node name="cheese314" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese314" parent="Stock" unique_id=433295314 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -7.74, 2.77, -21.5)
 
-[node name="fish315" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish315" parent="Stock" unique_id=789082504 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -7.74, 3.11, -13.1)
 
-[node name="Pasta316" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta316" parent="Stock" unique_id=226695634 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -5.88, 0.807, -0.6)
 
-[node name="ChickenLeg317" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg317" parent="Stock" unique_id=1594412540 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -5.88, 0.74, 7.8)
 
-[node name="Juice318" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice318" parent="Stock" unique_id=1638207880 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -5.88, 2.149, -1.8)
 
-[node name="Soap319" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap319" parent="Stock" unique_id=1127956555 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -5.88, 1.76, 1.8)
 
-[node name="Milk320" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk320" parent="Stock" unique_id=451263425 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -5.88, 1.76, 5.4)
 
-[node name="Eggs321" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs321" parent="Stock" unique_id=1954824918 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -5.88, 1.769, 9)
 
-[node name="meat322" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat322" parent="Stock" unique_id=1817562999 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -5.88, 2.79, -0.6)
 
-[node name="cheese323" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese323" parent="Stock" unique_id=83428724 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -5.88, 2.77, 7.8)
 
-[node name="fish324" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish324" parent="Stock" unique_id=2031263064 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -5.88, 1.08, -21.5)
 
-[node name="Pasta325" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta325" parent="Stock" unique_id=293585019 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -5.88, 0.807, -13.1)
 
-[node name="ChickenLeg326" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg326" parent="Stock" unique_id=1483163793 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -5.88, 1.76, -22.7)
 
-[node name="Juice327" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice327" parent="Stock" unique_id=289392248 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -5.88, 2.149, -19.1)
 
-[node name="Soap328" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap328" parent="Stock" unique_id=1546702646 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -5.88, 1.76, -15.5)
 
-[node name="Milk329" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk329" parent="Stock" unique_id=2007754559 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -5.88, 1.76, -11.9)
 
-[node name="Eggs330" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs330" parent="Stock" unique_id=861913836 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -5.88, 2.779, -21.5)
 
-[node name="meat331" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat331" parent="Stock" unique_id=787269388 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -5.88, 2.79, -13.1)
 
-[node name="cheese332" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese332" parent="Stock" unique_id=849677674 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -19.12, 0.74, -0.6)
 
-[node name="fish333" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish333" parent="Stock" unique_id=652785590 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -19.12, 1.08, 7.8)
 
-[node name="Pasta334" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta334" parent="Stock" unique_id=1210624634 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -19.12, 1.827, -1.8)
 
-[node name="ChickenLeg335" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg335" parent="Stock" unique_id=1743658857 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -19.12, 1.76, 1.8)
 
-[node name="Juice336" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice336" parent="Stock" unique_id=880239267 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -19.12, 2.149, 6.6)
 
-[node name="Soap337" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap337" parent="Stock" unique_id=1110757739 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -19.12, 2.77, -4.2)
 
-[node name="Milk338" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk338" parent="Stock" unique_id=1936554790 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -19.12, 2.77, 3)
 
-[node name="Eggs339" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs339" parent="Stock" unique_id=1679879645 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -19.12, 0.749, -25.1)
 
-[node name="meat340" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat340" parent="Stock" unique_id=1541432795 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -19.12, 0.76, -17.9)
 
-[node name="cheese341" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese341" parent="Stock" unique_id=462620456 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -19.12, 1.76, -25.1)
 
-[node name="fish342" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish342" parent="Stock" unique_id=1973983345 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -19.12, 2.1, -21.5)
 
-[node name="Pasta343" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta343" parent="Stock" unique_id=1677774013 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -19.12, 1.827, -17.9)
 
-[node name="ChickenLeg344" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg344" parent="Stock" unique_id=76516637 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -19.12, 1.76, -14.3)
 
-[node name="Juice345" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice345" parent="Stock" unique_id=899561640 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -19.12, 3.159, -25.1)
 
-[node name="Soap346" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap346" parent="Stock" unique_id=596514795 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -19.12, 2.77, -17.9)
 
-[node name="Milk347" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk347" parent="Stock" unique_id=792642535 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -17.26, 0.74, -4.2)
 
-[node name="Eggs348" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs348" parent="Stock" unique_id=1483031338 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -17.26, 0.749, 3)
 
-[node name="meat349" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat349" parent="Stock" unique_id=1912024044 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -17.26, 1.78, -3)
 
-[node name="cheese350" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese350" parent="Stock" unique_id=19754045 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -17.26, 1.76, 0.6)
 
-[node name="fish351" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish351" parent="Stock" unique_id=1502709086 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -17.26, 2.1, 4.2)
 
-[node name="Pasta352" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta352" parent="Stock" unique_id=1947705691 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -17.26, 1.827, 7.8)
 
-[node name="ChickenLeg353" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg353" parent="Stock" unique_id=783941077 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -17.26, 2.77, -1.8)
 
-[node name="Juice354" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice354" parent="Stock" unique_id=24599074 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -17.26, 3.159, 6.6)
 
-[node name="Soap355" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap355" parent="Stock" unique_id=1694610013 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -17.26, 0.74, -22.7)
 
-[node name="Milk356" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk356" parent="Stock" unique_id=1206836894 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -17.26, 0.74, -14.3)
 
-[node name="Eggs357" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs357" parent="Stock" unique_id=1803418193 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -17.26, 1.769, -23.9)
 
-[node name="meat358" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat358" parent="Stock" unique_id=556189799 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -17.26, 1.78, -20.3)
 
-[node name="cheese359" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese359" parent="Stock" unique_id=207573295 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -17.26, 1.76, -16.7)
 
-[node name="fish360" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish360" parent="Stock" unique_id=1879021422 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -17.26, 2.1, -13.1)
 
-[node name="Pasta361" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta361" parent="Stock" unique_id=1026064271 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -17.26, 2.837, -21.5)
 
-[node name="ChickenLeg362" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg362" parent="Stock" unique_id=1264828433 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -17.26, 2.77, -13.1)
 
-[node name="Juice363" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice363" parent="Stock" unique_id=851371865 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -29.24, 1.129, -0.6)
 
-[node name="Soap364" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap364" parent="Stock" unique_id=359137633 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -29.24, 0.74, 7.8)
 
-[node name="Milk365" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk365" parent="Stock" unique_id=867489381 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -29.24, 1.76, -1.8)
 
-[node name="Eggs366" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs366" parent="Stock" unique_id=286643133 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -29.24, 1.769, 1.8)
 
-[node name="meat367" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat367" parent="Stock" unique_id=1196574034 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -29.24, 1.78, 7.8)
 
-[node name="cheese368" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese368" parent="Stock" unique_id=1254465999 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -29.24, 2.77, -1.8)
 
-[node name="fish369" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish369" parent="Stock" unique_id=1494708604 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -29.24, 3.11, 6.6)
 
-[node name="Pasta370" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta370" parent="Stock" unique_id=1620124398 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -29.24, 0.807, -22.7)
 
-[node name="ChickenLeg371" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg371" parent="Stock" unique_id=117301738 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -29.24, 0.74, -14.3)
 
-[node name="Juice372" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice372" parent="Stock" unique_id=675469942 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -29.24, 2.149, -23.9)
 
-[node name="Soap373" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap373" parent="Stock" unique_id=779767562 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -29.24, 1.76, -20.3)
 
-[node name="Milk374" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk374" parent="Stock" unique_id=1619994422 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -29.24, 1.76, -16.7)
 
-[node name="Eggs375" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs375" parent="Stock" unique_id=568064091 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -29.24, 1.769, -11.9)
 
-[node name="meat376" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat376" parent="Stock" unique_id=280853512 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -29.24, 2.79, -21.5)
 
-[node name="cheese377" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese377" parent="Stock" unique_id=1285306501 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -29.24, 2.77, -13.1)
 
-[node name="fish378" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish378" parent="Stock" unique_id=1721385359 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -27.38, 1.08, -0.6)
 
-[node name="Pasta379" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta379" parent="Stock" unique_id=1112631611 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -27.38, 0.807, 7.8)
 
-[node name="ChickenLeg380" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg380" parent="Stock" unique_id=1431233195 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -27.38, 1.76, -1.8)
 
-[node name="Juice381" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice381" parent="Stock" unique_id=1880947238 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -27.38, 2.149, 1.8)
 
-[node name="Soap382" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap382" parent="Stock" unique_id=697600136 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -27.38, 1.76, 6.6)
 
-[node name="Milk383" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk383" parent="Stock" unique_id=1817173948 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -27.38, 2.77, -4.2)
 
-[node name="Eggs384" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs384" parent="Stock" unique_id=1160768678 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -27.38, 2.779, 3)
 
-[node name="meat385" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat385" parent="Stock" unique_id=1270342047 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -27.38, 0.76, -25.1)
 
-[node name="cheese386" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese386" parent="Stock" unique_id=818586452 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -27.38, 0.74, -17.9)
 
-[node name="fish387" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish387" parent="Stock" unique_id=1546135221 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -27.38, 2.1, -25.1)
 
-[node name="Pasta388" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta388" parent="Stock" unique_id=1367153977 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -27.38, 1.827, -21.5)
 
-[node name="ChickenLeg389" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg389" parent="Stock" unique_id=1790508477 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -27.38, 1.76, -17.9)
 
-[node name="Juice390" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice390" parent="Stock" unique_id=123721992 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -27.38, 2.149, -14.3)
 
-[node name="Soap391" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap391" parent="Stock" unique_id=1749245077 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -27.38, 2.77, -25.1)
 
-[node name="Milk392" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk392" parent="Stock" unique_id=1343460683 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -27.38, 2.77, -17.9)
 
-[node name="Eggs393" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs393" parent="Stock" unique_id=806676156 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -39.8, 0.749, -4.2)
 
-[node name="meat394" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat394" parent="Stock" unique_id=1086706485 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -39.8, 0.76, 3)
 
-[node name="cheese395" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese395" parent="Stock" unique_id=1236082795 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -39.8, 1.76, -1.8)
 
-[node name="fish396" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish396" parent="Stock" unique_id=902028338 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -39.8, 2.1, 1.8)
 
-[node name="Pasta397" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta397" parent="Stock" unique_id=399977754 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -39.8, 1.827, 5.4)
 
-[node name="ChickenLeg398" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg398" parent="Stock" unique_id=410020079 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -39.8, 1.76, 9)
 
-[node name="Juice399" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice399" parent="Stock" unique_id=763005609 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -39.8, 3.159, -0.6)
 
-[node name="Soap400" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap400" parent="Stock" unique_id=500390871 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -39.8, 2.77, 7.8)
 
-[node name="Milk401" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk401" parent="Stock" unique_id=1208595571 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -39.8, 0.74, -21.5)
 
-[node name="Eggs402" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs402" parent="Stock" unique_id=950930097 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -39.8, 0.749, -13.1)
 
-[node name="meat403" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat403" parent="Stock" unique_id=1545455025 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -39.8, 1.78, -22.7)
 
-[node name="cheese404" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese404" parent="Stock" unique_id=1228429024 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -39.8, 1.76, -19.1)
 
-[node name="fish405" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish405" parent="Stock" unique_id=1840799844 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -39.8, 2.1, -14.3)
 
-[node name="Pasta406" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta406" parent="Stock" unique_id=1667740469 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -39.8, 2.837, -25.1)
 
-[node name="ChickenLeg407" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg407" parent="Stock" unique_id=666801028 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -39.8, 2.77, -17.9)
 
-[node name="Juice408" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice408" parent="Stock" unique_id=1924202813 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -37.94, 1.129, -4.2)
 
-[node name="Soap409" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap409" parent="Stock" unique_id=156979891 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -37.94, 0.74, 3)
 
-[node name="Milk410" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk410" parent="Stock" unique_id=535702730 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -37.94, 1.76, -4.2)
 
-[node name="Eggs411" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs411" parent="Stock" unique_id=25132345 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -37.94, 1.769, -0.6)
 
-[node name="meat412" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat412" parent="Stock" unique_id=818562430 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -37.94, 1.78, 3)
 
-[node name="cheese413" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese413" parent="Stock" unique_id=1413931862 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -37.94, 1.76, 9)
 
-[node name="fish414" parent="Stock" instance=ExtResource("14_fish")]
+[node name="fish414" parent="Stock" unique_id=634495139 instance=ExtResource("14_fish")]
 transform = Transform3D(-0.081672125, 0, 3.1189308, 0, 3.12, 0, -3.1189308, 0, -0.081672125, -37.94, 3.11, -0.6)
 
-[node name="Pasta415" parent="Stock" instance=ExtResource("11_Pasta")]
+[node name="Pasta415" parent="Stock" unique_id=596880462 instance=ExtResource("11_Pasta")]
 transform = Transform3D(10.355, 0, 0, 0, 10.355, 0, 0, 0, 10.355, -37.94, 2.837, 7.8)
 
-[node name="ChickenLeg416" parent="Stock" instance=ExtResource("18_ChickenLeg")]
+[node name="ChickenLeg416" parent="Stock" unique_id=584617301 instance=ExtResource("18_ChickenLeg")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -37.94, 0.74, -21.5)
 
-[node name="Juice417" parent="Stock" instance=ExtResource("10_Juice")]
+[node name="Juice417" parent="Stock" unique_id=1092753954 instance=ExtResource("10_Juice")]
 transform = Transform3D(26.525, 0, 0, 0, -1.1594445e-06, -26.525, 0, 26.525, -1.1594445e-06, -37.94, 1.129, -13.1)
 
-[node name="Soap418" parent="Stock" instance=ExtResource("17_Soap")]
+[node name="Soap418" parent="Stock" unique_id=1830380280 instance=ExtResource("17_Soap")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -37.94, 1.76, -22.7)
 
-[node name="Milk419" parent="Stock" instance=ExtResource("15_Milk")]
+[node name="Milk419" parent="Stock" unique_id=1832800345 instance=ExtResource("15_Milk")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -37.94, 1.76, -19.1)
 
-[node name="Eggs420" parent="Stock" instance=ExtResource("12_Eggs")]
+[node name="Eggs420" parent="Stock" unique_id=291434917 instance=ExtResource("12_Eggs")]
 transform = Transform3D(-2.7734876e-07, 0, -6.345, 0, 6.345, 0, 6.345, 0, -2.7734876e-07, -37.94, 1.769, -15.5)
 
-[node name="meat421" parent="Stock" instance=ExtResource("13_meat")]
+[node name="meat421" parent="Stock" unique_id=1730368932 instance=ExtResource("13_meat")]
 transform = Transform3D(-6.582935e-07, 0, -15.06, 0, 15.06, 0, 15.06, 0, -6.582935e-07, -37.94, 2.79, -25.1)
 
-[node name="cheese422" parent="Stock" instance=ExtResource("16_cheese")]
+[node name="cheese422" parent="Stock" unique_id=1107027498 instance=ExtResource("16_cheese")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -37.94, 2.77, -17.9)
 
-[node name="lettuce423" parent="Stock" instance=ExtResource("22_lettuce")]
+[node name="lettuce423" parent="Stock" unique_id=982365441 instance=ExtResource("22_lettuce")]
 transform = Transform3D(4.42, 0, 0, 0, 4.42, 0, 0, 0, 4.42, 8.4, 0.518533, -22.882)
 
-[node name="lettuce424" parent="Stock" instance=ExtResource("22_lettuce")]
+[node name="lettuce424" parent="Stock" unique_id=393618105 instance=ExtResource("22_lettuce")]
 transform = Transform3D(4.42, 0, 0, 0, 4.42, 0, 0, 0, 4.42, 8.4, 1.08248, -21.482)
 
-[node name="lettuce425" parent="Stock" instance=ExtResource("22_lettuce")]
+[node name="lettuce425" parent="Stock" unique_id=990424750 instance=ExtResource("22_lettuce")]
 transform = Transform3D(4.42, 0, 0, 0, 4.42, 0, 0, 0, 4.42, 8.4, 0.518533, -19.382)
 
-[node name="lettuce426" parent="Stock" instance=ExtResource("22_lettuce")]
+[node name="lettuce426" parent="Stock" unique_id=438545648 instance=ExtResource("22_lettuce")]
 transform = Transform3D(4.42, 0, 0, 0, 4.42, 0, 0, 0, 4.42, 9.8, 0.518533, -22.882)
 
-[node name="lettuce427" parent="Stock" instance=ExtResource("22_lettuce")]
+[node name="lettuce427" parent="Stock" unique_id=955197757 instance=ExtResource("22_lettuce")]
 transform = Transform3D(4.42, 0, 0, 0, 4.42, 0, 0, 0, 4.42, 10.5, 0.619111, -22.182)
 
-[node name="lettuce428" parent="Stock" instance=ExtResource("22_lettuce")]
+[node name="lettuce428" parent="Stock" unique_id=43711650 instance=ExtResource("22_lettuce")]
 transform = Transform3D(4.42, 0, 0, 0, 4.42, 0, 0, 0, 4.42, 10.5, 0.626838, -20.782)
 
-[node name="tomate429" parent="Stock" instance=ExtResource("21_tomate")]
+[node name="tomate429" parent="Stock" unique_id=1890429672 instance=ExtResource("21_tomate")]
 transform = Transform3D(26.79, 0, 0, 0, 26.79, 0, 0, 0, 26.79, 8.4, 0.518533, -14.742)
 
-[node name="tomate430" parent="Stock" instance=ExtResource("21_tomate")]
+[node name="tomate430" parent="Stock" unique_id=2040810580 instance=ExtResource("21_tomate")]
 transform = Transform3D(26.79, 0, 0, 0, 26.79, 0, 0, 0, 26.79, 8.4, 1.08248, -13.342)
 
-[node name="tomate431" parent="Stock" instance=ExtResource("21_tomate")]
+[node name="tomate431" parent="Stock" unique_id=1650820139 instance=ExtResource("21_tomate")]
 transform = Transform3D(26.79, 0, 0, 0, 26.79, 0, 0, 0, 26.79, 8.4, 0.518533, -11.242)
 
-[node name="tomate432" parent="Stock" instance=ExtResource("21_tomate")]
+[node name="tomate432" parent="Stock" unique_id=1921038402 instance=ExtResource("21_tomate")]
 transform = Transform3D(26.79, 0, 0, 0, 26.79, 0, 0, 0, 26.79, 8.4, 0.898083, -7.742)
 
-[node name="tomate433" parent="Stock" instance=ExtResource("21_tomate")]
+[node name="tomate433" parent="Stock" unique_id=213762271 instance=ExtResource("21_tomate")]
 transform = Transform3D(26.79, 0, 0, 0, 26.79, 0, 0, 0, 26.79, 9.8, 0.518533, -14.742)
 
-[node name="tomate434" parent="Stock" instance=ExtResource("21_tomate")]
+[node name="tomate434" parent="Stock" unique_id=284621037 instance=ExtResource("21_tomate")]
 transform = Transform3D(26.79, 0, 0, 0, 26.79, 0, 0, 0, 26.79, 9.8, 0.897249, -7.742)
 
-[node name="tomate435" parent="Stock" instance=ExtResource("21_tomate")]
+[node name="tomate435" parent="Stock" unique_id=1806780339 instance=ExtResource("21_tomate")]
 transform = Transform3D(26.79, 0, 0, 0, 26.79, 0, 0, 0, 26.79, 10.5, 0.619111, -14.042)
 
-[node name="tomate436" parent="Stock" instance=ExtResource("21_tomate")]
+[node name="tomate436" parent="Stock" unique_id=2042760853 instance=ExtResource("21_tomate")]
 transform = Transform3D(26.79, 0, 0, 0, 26.79, 0, 0, 0, 26.79, 10.5, 0.626838, -12.642)
 
-[node name="banana437" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana437" parent="Stock" unique_id=1594402482 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 8.4, 1.08634, -6.28)
 
-[node name="banana438" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana438" parent="Stock" unique_id=1467722231 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 8.4, 1.07862, -4.88)
 
-[node name="banana439" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana439" parent="Stock" unique_id=628044041 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 8.4, 0.518533, -3.48)
 
-[node name="banana440" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana440" parent="Stock" unique_id=493156023 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 8.4, 0.518533, 0.02)
 
-[node name="banana441" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana441" parent="Stock" unique_id=723196332 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 9.1, 0.518533, -6.98)
 
-[node name="banana442" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana442" parent="Stock" unique_id=1681172319 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 9.8, 0.518533, 0.02)
 
-[node name="banana443" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana443" parent="Stock" unique_id=1143891939 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 10.5, 0.518533, -6.98)
 
-[node name="banana444" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana444" parent="Stock" unique_id=833751703 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 10.5, 0.622971, -5.58)
 
-[node name="banana445" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana445" parent="Stock" unique_id=840693889 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 10.5, 0.894827, -4.18)
 
-[node name="banana446" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana446" parent="Stock" unique_id=603886131 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 8.4, 1.08634, 1.257)
 
-[node name="banana447" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana447" parent="Stock" unique_id=1733315179 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 8.4, 1.07861, 2.657)
 
-[node name="banana448" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana448" parent="Stock" unique_id=1656273139 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 8.4, 0.518533, 4.057)
 
-[node name="banana449" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana449" parent="Stock" unique_id=262189180 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 8.4, 0.518533, 7.557)
 
-[node name="banana450" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana450" parent="Stock" unique_id=186638152 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 9.1, 0.518533, 0.557)
 
-[node name="banana451" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana451" parent="Stock" unique_id=741415147 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 9.8, 0.518533, 7.557)
 
-[node name="banana452" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana452" parent="Stock" unique_id=622296675 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 10.5, 0.518533, 0.557)
 
-[node name="banana453" parent="Stock" instance=ExtResource("19_banana")]
+[node name="banana453" parent="Stock" unique_id=1331409905 instance=ExtResource("19_banana")]
 transform = Transform3D(26.7, 0, 0, 0, 26.7, 0, 0, 0, 26.7, 10.5, 0.622973, 1.957)
 
-[node name="grapes454" parent="Stock" instance=ExtResource("20_grapes")]
+[node name="grapes454" parent="Stock" unique_id=863114269 instance=ExtResource("20_grapes")]
 transform = Transform3D(30.585, 0, 0, 0, 30.585, 0, 0, 0, 30.585, 8.4, 1.08634, 8.967)
 
-[node name="grapes455" parent="Stock" instance=ExtResource("20_grapes")]
+[node name="grapes455" parent="Stock" unique_id=1110218802 instance=ExtResource("20_grapes")]
 transform = Transform3D(30.585, 0, 0, 0, 30.585, 0, 0, 0, 30.585, 8.4, 1.07861, 10.367)
 
-[node name="grapes456" parent="Stock" instance=ExtResource("20_grapes")]
+[node name="grapes456" parent="Stock" unique_id=1127019022 instance=ExtResource("20_grapes")]
 transform = Transform3D(30.585, 0, 0, 0, 30.585, 0, 0, 0, 30.585, 8.4, 0.518533, 11.767)
 
-[node name="grapes457" parent="Stock" instance=ExtResource("20_grapes")]
+[node name="grapes457" parent="Stock" unique_id=1530786879 instance=ExtResource("20_grapes")]
 transform = Transform3D(30.585, 0, 0, 0, 30.585, 0, 0, 0, 30.585, 9.1, 0.518533, 8.267)
 
-[node name="grapes458" parent="Stock" instance=ExtResource("20_grapes")]
+[node name="grapes458" parent="Stock" unique_id=2057249516 instance=ExtResource("20_grapes")]
 transform = Transform3D(30.585, 0, 0, 0, 30.585, 0, 0, 0, 30.585, 9.8, 0.945537, 8.967)
 
-[node name="grapes459" parent="Stock" instance=ExtResource("20_grapes")]
+[node name="grapes459" parent="Stock" unique_id=1809953927 instance=ExtResource("20_grapes")]
 transform = Transform3D(30.585, 0, 0, 0, 30.585, 0, 0, 0, 30.585, 9.8, 0.953264, 10.367)
 
-[node name="grapes460" parent="Stock" instance=ExtResource("20_grapes")]
+[node name="grapes460" parent="Stock" unique_id=199915823 instance=ExtResource("20_grapes")]
 transform = Transform3D(30.585, 0, 0, 0, 30.585, 0, 0, 0, 30.585, 10.5, 0.518533, 8.267)
 
-[node name="grapes461" parent="Stock" instance=ExtResource("20_grapes")]
+[node name="grapes461" parent="Stock" unique_id=1794963829 instance=ExtResource("20_grapes")]
 transform = Transform3D(30.585, 0, 0, 0, 30.585, 0, 0, 0, 30.585, 10.5, 0.622973, 9.667)
 
-[node name="grapes462" parent="Stock" instance=ExtResource("20_grapes")]
+[node name="grapes462" parent="Stock" unique_id=1352411273 instance=ExtResource("20_grapes")]
 transform = Transform3D(30.585, 0, 0, 0, 30.585, 0, 0, 0, 30.585, 10.5, 0.894992, 11.067)
 
-[node name="Roof" type="CSGBox3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.85, 5.0, -8.45)
+[node name="Roof" type="CSGBox3D" parent="." unique_id=1698222580]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.85, 9.985804, -8.45)
 cast_shadow = 0
 size = Vector3(82.1, 0.4, 56.5)
 material = SubResource("Mat_roof")
 
-[node name="HangingLights" type="Node3D" parent="."]
+[node name="HangingLights" type="Node3D" parent="." unique_id=1455827752]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.9531107, 0)
 
-[node name="HangingLight0" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight0" parent="HangingLights" unique_id=1234248849 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50, 4.8, -27)
 
-[node name="HangingLight1" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight1" parent="HangingLights" unique_id=119621717 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50, 4.8, -13)
 
-[node name="HangingLight2" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight2" parent="HangingLights" unique_id=1581962071 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50, 4.8, 1)
 
-[node name="HangingLight3" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight3" parent="HangingLights" unique_id=725250433 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50, 4.8, 14)
 
-[node name="HangingLight4" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight4" parent="HangingLights" unique_id=537596960 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37, 4.8, -27)
 
-[node name="HangingLight5" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight5" parent="HangingLights" unique_id=656779407 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37, 4.8, -13)
 
-[node name="HangingLight6" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight6" parent="HangingLights" unique_id=2141780718 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37, 4.8, 1)
 
-[node name="HangingLight7" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight7" parent="HangingLights" unique_id=866935503 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37, 4.8, 14)
 
-[node name="HangingLight8" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight8" parent="HangingLights" unique_id=11465719 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24, 4.8, -27)
 
-[node name="HangingLight9" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight9" parent="HangingLights" unique_id=491140065 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24, 4.8, -13)
 
-[node name="HangingLight10" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight10" parent="HangingLights" unique_id=1979825342 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24, 4.8, 1)
 
-[node name="HangingLight11" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight11" parent="HangingLights" unique_id=1654445660 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24, 4.8, 14)
 
-[node name="HangingLight12" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight12" parent="HangingLights" unique_id=1692768044 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 4.8, -27)
 
-[node name="HangingLight13" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight13" parent="HangingLights" unique_id=714628087 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 4.8, -13)
 
-[node name="HangingLight14" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight14" parent="HangingLights" unique_id=1275603816 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 4.8, 1)
 
-[node name="HangingLight15" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight15" parent="HangingLights" unique_id=1434582670 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 4.8, 14)
 
-[node name="HangingLight16" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight16" parent="HangingLights" unique_id=1297224761 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 4.8, -27)
 
-[node name="HangingLight17" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight17" parent="HangingLights" unique_id=1329678150 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 4.8, -13)
 
-[node name="HangingLight18" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight18" parent="HangingLights" unique_id=913058534 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 4.8, 1)
 
-[node name="HangingLight19" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight19" parent="HangingLights" unique_id=958628143 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 4.8, 14)
 
-[node name="HangingLight20" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight20" parent="HangingLights" unique_id=659922105 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 4.8, -27)
 
-[node name="HangingLight21" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight21" parent="HangingLights" unique_id=1963228426 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 4.8, -13)
 
-[node name="HangingLight22" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight22" parent="HangingLights" unique_id=2054615582 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 4.8, 1)
 
-[node name="HangingLight23" parent="HangingLights" instance=ExtResource("90_hlight")]
+[node name="HangingLight23" parent="HangingLights" unique_id=417119947 instance=ExtResource("90_hlight")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 4.8, 14)
 
-[node name="Items" type="Node3D" parent="."]
+[node name="Items" type="Node3D" parent="." unique_id=1605856510]
 
-[node name="Apple" parent="Items" instance=ExtResource("4_item")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.8, 1.4, 3.0)
+[node name="Apple" parent="Items" unique_id=1268920337 instance=ExtResource("4_item")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.8, 1.4, 3)
 item_name = "Apple"
 product_path = NodePath("../../NavigationRegion3D/Store/Apple")
 
-[node name="Bread" parent="Items" instance=ExtResource("4_item")]
+[node name="Bread" parent="Items" unique_id=991270797 instance=ExtResource("4_item")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.2, 2.1, -11.3)
 item_name = "Bread"
 product_path = NodePath("../../NavigationRegion3D/Store/Bread")
 
-[node name="Bread2" parent="Items" instance=ExtResource("4_item")]
+[node name="Bread2" parent="Items" unique_id=1102136030 instance=ExtResource("4_item")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.9, 2.1, -11.3)
 item_name = "Bread"
 product_path = NodePath("../../NavigationRegion3D/Store/Bread2")
 
-[node name="Chocolate" parent="Items" instance=ExtResource("4_item")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.0, 2.0, 10.2)
+[node name="Chocolate" parent="Items" unique_id=952529602 instance=ExtResource("4_item")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2, 10.2)
 item_name = "Chocolate"
 product_path = NodePath("../../NavigationRegion3D/Store/ChocolateRigidBody/chocolate")
 
-[node name="Chocolate2" parent="Items" instance=ExtResource("4_item")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.1, 1.8, -10.7)
-item_name = "Chocolate"
-product_path = NodePath("../../NavigationRegion3D/Store/ChocolateRigidBody/chocolate2")
-
-[node name="IceCream" parent="Items" instance=ExtResource("4_item")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -54.7, 1.0, -18.7)
+[node name="IceCream" parent="Items" unique_id=182029806 instance=ExtResource("4_item")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -54.7, 1, -18.7)
 item_name = "Ice Cream"
 product_path = NodePath("../../NavigationRegion3D/Store/IceCream")
 
-[node name="Zombies" type="Node3D" parent="."]
+[node name="Zombies" type="Node3D" parent="." unique_id=486368072]
 
-[node name="Zombie" parent="Zombies" instance=ExtResource("5_zombie")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.0, 0.5, -7.6)
+[node name="Zombie" parent="Zombies" unique_id=775020965 instance=ExtResource("5_zombie")]
+transform = Transform3D(2.075, 0, 0, 0, 2.075, 0, 0, 0, 2.075, -14, 0.5, -7.6)
 
-[node name="Zombie2" parent="Zombies" instance=ExtResource("5_zombie")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -44.0, 0.5, -10.0)
+[node name="Zombie2" parent="Zombies" unique_id=1845985964 instance=ExtResource("5_zombie")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -44, 0.5, -10)
 
-[node name="Zombie3" parent="Zombies" instance=ExtResource("5_zombie")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -32.0, 0.5, 14.0)
+[node name="Zombie3" parent="Zombies" unique_id=1413446731 instance=ExtResource("5_zombie")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -32, 0.8505511, 14)
 
-[node name="HUD" type="CanvasLayer" parent="."]
+[node name="HUD" type="CanvasLayer" parent="." unique_id=246323997]
 
-[node name="ListLabel" type="Label" parent="HUD"]
+[node name="ListLabel" type="Label" parent="HUD" unique_id=2141949641]
 visible = false
 offset_left = 20.0
 offset_top = 20.0
@@ -1192,7 +1175,7 @@ theme_override_constants/outline_size = 8
 theme_override_font_sizes/font_size = 24
 text = "SHOPPING LIST"
 
-[node name="Message" type="Label" parent="HUD"]
+[node name="Message" type="Label" parent="HUD" unique_id=982516964]
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
@@ -1206,7 +1189,7 @@ theme_override_constants/outline_size = 8
 theme_override_font_sizes/font_size = 24
 horizontal_alignment = 1
 
-[node name="Prompt" type="PanelContainer" parent="HUD"]
+[node name="Prompt" type="PanelContainer" parent="HUD" unique_id=1922582873]
 visible = false
 anchors_preset = 7
 anchor_left = 0.5
@@ -1221,11 +1204,11 @@ grow_horizontal = 2
 grow_vertical = 0
 theme_override_styles/panel = SubResource("StyleBoxFlat_box")
 
-[node name="Row" type="HBoxContainer" parent="HUD/Prompt"]
+[node name="Row" type="HBoxContainer" parent="HUD/Prompt" unique_id=1110620088]
 layout_mode = 2
 theme_override_constants/separation = 16
 
-[node name="Ring" type="TextureProgressBar" parent="HUD/Prompt/Row"]
+[node name="Ring" type="TextureProgressBar" parent="HUD/Prompt/Row" unique_id=605067883]
 custom_minimum_size = Vector2(72, 72)
 layout_mode = 2
 size_flags_vertical = 4
@@ -1235,7 +1218,7 @@ texture_progress = SubResource("GradientTexture2D_ring")
 tint_under = Color(1, 1, 1, 0.2)
 tint_progress = Color(0.55, 0.95, 0.6, 1)
 
-[node name="Key" type="Label" parent="HUD/Prompt/Row/Ring"]
+[node name="Key" type="Label" parent="HUD/Prompt/Row/Ring" unique_id=1123490823]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1247,23 +1230,23 @@ text = "E"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Text" type="VBoxContainer" parent="HUD/Prompt/Row"]
+[node name="Text" type="VBoxContainer" parent="HUD/Prompt/Row" unique_id=378800211]
 layout_mode = 2
 size_flags_vertical = 4
 theme_override_constants/separation = 2
 
-[node name="Hint" type="Label" parent="HUD/Prompt/Row/Text"]
+[node name="Hint" type="Label" parent="HUD/Prompt/Row/Text" unique_id=2142941100]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 0.65)
 theme_override_font_sizes/font_size = 15
 text = "HOLD E TO COLLECT"
 
-[node name="Name" type="Label" parent="HUD/Prompt/Row/Text"]
+[node name="Name" type="Label" parent="HUD/Prompt/Row/Text" unique_id=1969137538]
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
 text = "Item"
 
-[node name="MessageTimer" type="Timer" parent="."]
+[node name="MessageTimer" type="Timer" parent="." unique_id=541926772]
 wait_time = 4.0
 one_shot = true
 

@@ -98,7 +98,7 @@ func change_state(new_state: State):
 		State.IDLE:
 			velocity = Vector3.ZERO
 			animation_player.play("Zombie_Idle")
-
+	
 		State.CHASE:
 			animation_player.play("Zombie_Walk")
 
