@@ -44,9 +44,6 @@ size = Vector3(0.6567774, 0.07370605, 0.5173242)
 [sub_resource type="BoxShape3D" id="BoxShape3D_nlb7l"]
 size = Vector3(0.119140625, 0.6994934, 0.37265015)
 
-[sub_resource type="NavigationMesh" id="NavigationMesh_i0uuj"]
-agent_height = 2.0
-
 [node name="Node3D" type="Node3D" unique_id=258233133]
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=2065973775]
@@ -225,9 +222,6 @@ transform = Transform3D(26.79, 0, 0, 0, 26.79, 0, 0, 0, 26.79, 9.537032, 1.28379
 
 [node name="lettuce" parent="." unique_id=143411433 instance=ExtResource("19_fn82o")]
 transform = Transform3D(4.42, 0, 0, 0, 4.42, 0, 0, 0, 4.42, 9.89309, 1.276475, -20.526491)
-
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=717368474]
-navigation_mesh = SubResource("NavigationMesh_i0uuj")
 
 [editable path="ProduceShelf"]
 [editable path="ProduceShelf2"]

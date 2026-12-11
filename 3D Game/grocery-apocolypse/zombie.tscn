@@ -74,14 +74,15 @@ shape = SubResource("CapsuleShape3D_body")
 [node name="Model" parent="." unique_id=2071003969 instance=ExtResource("2_model")]
 transform = Transform3D(0.99280864, 0.119712204, 0, -0.11836796, 0.9816605, -0.14943814, -0.017889569, 0.14836349, 0.9887711, 0, 0, 0)
 
-[node name="HumanoidBase_NotOverlapping" parent="Model" index="0" unique_id=2140136231]
+[node name="HumanoidBase_NotOverlapping" parent="Model" index="0" unique_id=485415171]
 visible = false
 material_override = SubResource("StandardMaterial3D_skin")
 
-[node name="HumanoidBase_Overlapping" parent="Model" index="1" unique_id=1973901240]
+[node name="HumanoidBase_Overlapping" parent="Model" index="1" unique_id=71233763]
 visible = false
 
 [node name="convert" parent="Model" unique_id=1755055133 instance=ExtResource("3_jmu02")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1366352270]
 libraries/ = SubResource("AnimationLibrary_zombie")

@@ -6,6 +6,7 @@ extends CharacterBody3D
 
 var state = "idle"
 var player = null
+<<<<<<< HEAD
 var touching = false
 var attack_wait = 0.0
 
@@ -15,6 +16,8 @@ var knockback_velocity := Vector3.ZERO
 
 func apply_knockback(push_direction: Vector3, force: float):
 	knockback_velocity = push_direction.normalized() * force
+=======
+>>>>>>> 0982936d078c160461dc392c7b3eae21795f877d
 
 
 func _physics_process(delta):
@@ -30,6 +33,7 @@ func _physics_process(delta):
 		"chasing":
 			$NavigationAgent3D.target_position = player.global_position
 
+<<<<<<< HEAD
 			var next_position = $NavigationAgent3D.get_next_path_position()
 			var move_direction = next_position - global_position
 
@@ -60,6 +64,11 @@ func _physics_process(delta):
 		if attack_wait <= 0:
 			attack_wait = attack_delay
 			get_tree().current_scene.hurt()
+=======
+	# turn the zombie the way it is walking
+	if Vector2(velocity.x, velocity.z).length() > 0.1:
+		$Model.rotation.y = atan2(-velocity.x, -velocity.z)
+>>>>>>> 0982936d078c160461dc392c7b3eae21795f877d
 
 	move_and_slide()
 
@@ -83,6 +92,7 @@ func _on_vision_body_exited(body):
 
 func _on_hitbox_body_entered(body):
 	if body.is_in_group("player"):
+<<<<<<< HEAD
 		touching = true
 		attack_wait = 0.8
 
@@ -97,3 +107,6 @@ func push_zombie(body):
 		push_direction.y = 0
 
 		body.apply_knockback(push_direction, 12.0)
+=======
+		get_tree().current_scene.lose()
+>>>>>>> 0982936d078c160461dc392c7b3eae21795f877d
