@@ -3,16 +3,55 @@
 [ext_resource type="Script" uid="uid://cdq4myvq76hhn" path="res://character_body_3d.gd" id="1_0eec5"]
 [ext_resource type="PackedScene" uid="uid://763jshsggfbx" path="res://shopping_cart_model/shopping cart.gltf" id="2_y6rpq"]
 [ext_resource type="Script" uid="uid://dpy0ddke5rswn" path="res://cart_items.gd" id="3_xj6ya"]
-[ext_resource type="PackedScene" uid="uid://b2gasyv6tq7n1" path="res://apple.fbx" id="4_ps4r8"]
+[ext_resource type="PackedScene" uid="uid://b2gasyv6tq7n1" path="res://Apple.fbx" id="4_ps4r8"]
 [ext_resource type="PackedScene" uid="uid://evtpjc52birm" path="res://Bread.fbx" id="5_utase"]
 [ext_resource type="PackedScene" uid="uid://dw4nacsnm7egc" path="res://chocolate.fbx" id="6_44v5o"]
 [ext_resource type="PackedScene" uid="uid://d2q55bdbgpa4c" path="res://IceCream.fbx" id="7_c3nvr"]
+[ext_resource type="FontFile" uid="uid://c0p2qr4ao1m7v" path="res://AikoMatcha-3aOeZ.ttf" id="8_listfont"]
+[ext_resource type="AudioStream" uid="uid://c4clsfebvtmqu" path="res://grocery store music but you're stuck at the backrooms.mp3" id="9_44v5o"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_y6rpq"]
 
+[sub_resource type="Animation" id="Animation_c3nvr"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, -1.325825)]
+}
+
+[sub_resource type="Animation" id="Animation_44v5o"]
+resource_name = "Shopping cart push"
+length = 1.0333333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.033333335, 0.2, 0.4, 0.5, 0.6, 0.6333333, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, -1.325825), Vector3(0, 0, -1.4278551), Vector3(0, 0, -1.6337094), Vector3(0, 0, -1.8350155), Vector3(0, 0, -1.7974229), Vector3(0, 0, -1.7974229), Vector3(0, 0, -1.3849692)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_c3nvr"]
+_data = {
+&"RESET": SubResource("Animation_c3nvr"),
+&"Shopping cart push": SubResource("Animation_44v5o")
+}
+
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_xj6ya"]
 
-[node name="MainPlayer" type="Node3D" unique_id=1590159726]
+[node name="MainPlayer" type="Node3D" unique_id=1590159726 groups=["player"]]
 
 [node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=1412061741]
 script = ExtResource("1_0eec5")
@@ -22,11 +61,29 @@ shape = SubResource("CapsuleShape3D_y6rpq")
 
 [node name="Head" type="Node3D" parent="CharacterBody3D" unique_id=955846716]
 
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="CharacterBody3D/Head" unique_id=1404381330]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7691097, -0.05096656)
+stream = ExtResource("9_44v5o")
+volume_db = -34.805
+unit_size = 9.6
+autoplay = true
+
 [node name="Camera3D" type="Camera3D" parent="CharacterBody3D/Head" unique_id=377299803]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4302446, 0.013551235)
 
+[node name="ListPaper" type="Label3D" parent="CharacterBody3D/Head" unique_id=1664499732]
+transform = Transform3D(0.978148, 0, -0.207912, -0.0289357, 0.990268, -0.136132, 0.205888, 0.139173, 0.968628, -0.68, 1.1, -0.85)
+pixel_size = 0.00062
+no_depth_test = true
+modulate = Color(1, 0.97, 0.85, 1)
+text = "SHOPPING LIST"
+font = ExtResource("8_listfont")
+font_size = 72
+outline_size = 14
+horizontal_alignment = 0
+
 [node name="ShoppingCart" parent="CharacterBody3D/Head" unique_id=1061309883 instance=ExtResource("2_y6rpq")]
-transform = Transform3D(-0.1, 0, -8.742278e-09, 0, 0.1, 0, 8.742278e-09, 0, -0.1, 0, 0, -1.4)
+transform = Transform3D(-0.1, 0, -8.742278e-09, 0, 0.1, 0, 8.742278e-09, 0, -0.1, 0, 0, -1.325825)
 
 [node name="CartItems" type="Node3D" parent="CharacterBody3D/Head/ShoppingCart" unique_id=423778474]
 script = ExtResource("3_xj6ya")
@@ -46,6 +103,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.62981635, 1.0202855, -2.953
 
 [node name="IceCreamSlot" type="Marker3D" parent="CharacterBody3D/Head/ShoppingCart/CartItems" unique_id=780727341]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.673964, 1.525274, -3.2393742)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="CharacterBody3D/Head/ShoppingCart" unique_id=424432179]
+libraries/ = SubResource("AnimationLibrary_c3nvr")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D" unique_id=111346106]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.641328, 0)
