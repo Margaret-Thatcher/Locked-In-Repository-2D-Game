@@ -16,6 +16,12 @@ var bob_time = 0.0
 var head_start_y = 0.0
 #for head bobble
 
+@onready var anim = $AnimationPlayer
+
+func _input(event):
+	if event.is_action_pressed("ui_select"):
+		anim.play("Shopping cart push")
+		
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	
@@ -67,3 +73,9 @@ func _physics_process(delta: float) -> void:
 		velocity.z = move_toward(velocity.z, 0, current_speed)
 
 	move_and_slide()
+	
+func _on_cart_hitbox_body_entered(body):
+	if body.is_in_group("zombie"):
+		var direction = (body.global_position - global_position).normalized()
+
+		body.apply_knockback(direction, 12.0)

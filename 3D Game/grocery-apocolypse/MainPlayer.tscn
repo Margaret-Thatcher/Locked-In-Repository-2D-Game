@@ -10,8 +10,6 @@
 [ext_resource type="FontFile" uid="uid://c0p2qr4ao1m7v" path="res://AikoMatcha-3aOeZ.ttf" id="8_listfont"]
 [ext_resource type="AudioStream" uid="uid://c4clsfebvtmqu" path="res://grocery store music but you're stuck at the backrooms.mp3" id="9_44v5o"]
 
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_y6rpq"]
-
 [sub_resource type="Animation" id="Animation_c3nvr"]
 length = 0.001
 tracks/0/type = "value"
@@ -29,7 +27,7 @@ tracks/0/keys = {
 
 [sub_resource type="Animation" id="Animation_44v5o"]
 resource_name = "Shopping cart push"
-length = 1.0333333
+length = 0.43333334
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -37,10 +35,10 @@ tracks/0/path = NodePath(".:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0.033333335, 0.2, 0.4, 0.5, 0.6, 0.6333333, 0.8),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0.033333335, 0.13333334, 0.2, 0.23333335, 0.26666668, 0.36666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
 "update": 0,
-"values": [Vector3(0, 0, -1.325825), Vector3(0, 0, -1.4278551), Vector3(0, 0, -1.6337094), Vector3(0, 0, -1.8350155), Vector3(0, 0, -1.7974229), Vector3(0, 0, -1.7974229), Vector3(0, 0, -1.3849692)]
+"values": [Vector3(0, 0, -1.325825), Vector3(0, 0, -1.4278551), Vector3(0, 0, -1.6337094), Vector3(0, 0, -1.7974229), Vector3(0, 0, -1.7974229), Vector3(0, 0, -1.3849692)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_c3nvr"]
@@ -49,6 +47,12 @@ _data = {
 &"Shopping cart push": SubResource("Animation_44v5o")
 }
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_44v5o"]
+size = Vector3(1, 1.7615967, 2.3304749)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nlb7l"]
+size = Vector3(6.685222, 1.1815872, 0.4456997)
+
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_xj6ya"]
 
 [node name="MainPlayer" type="Node3D" unique_id=1590159726 groups=["player"]]
@@ -56,8 +60,13 @@ _data = {
 [node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=1412061741]
 script = ExtResource("1_0eec5")
 
+[node name="AnimationPlayer" type="AnimationPlayer" parent="CharacterBody3D" unique_id=424432179]
+root_node = NodePath("../Head/ShoppingCart")
+libraries/ = SubResource("AnimationLibrary_c3nvr")
+
 [node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=409722095]
-shape = SubResource("CapsuleShape3D_y6rpq")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7457886, -0.6652374)
+shape = SubResource("BoxShape3D_44v5o")
 
 [node name="Head" type="Node3D" parent="CharacterBody3D" unique_id=955846716]
 
@@ -85,6 +94,12 @@ horizontal_alignment = 0
 [node name="ShoppingCart" parent="CharacterBody3D/Head" unique_id=1061309883 instance=ExtResource("2_y6rpq")]
 transform = Transform3D(-0.1, 0, -8.742278e-09, 0, 0.1, 0, 8.742278e-09, 0, -0.1, 0, 0, -1.325825)
 
+[node name="StaticBody3D" type="StaticBody3D" parent="CharacterBody3D/Head/ShoppingCart" unique_id=321936854]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D/Head/ShoppingCart/StaticBody3D" unique_id=2137168649]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.78906024, 3.7702143, 6.7097816)
+shape = SubResource("BoxShape3D_nlb7l")
+
 [node name="CartItems" type="Node3D" parent="CharacterBody3D/Head/ShoppingCart" unique_id=423778474]
 script = ExtResource("3_xj6ya")
 apple_model = ExtResource("4_ps4r8")
@@ -103,9 +118,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.62981635, 1.0202855, -2.953
 
 [node name="IceCreamSlot" type="Marker3D" parent="CharacterBody3D/Head/ShoppingCart/CartItems" unique_id=780727341]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.673964, 1.525274, -3.2393742)
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="CharacterBody3D/Head/ShoppingCart" unique_id=424432179]
-libraries/ = SubResource("AnimationLibrary_c3nvr")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D" unique_id=111346106]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.641328, 0)

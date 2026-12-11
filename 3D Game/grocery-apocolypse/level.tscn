@@ -1044,7 +1044,7 @@ transform = Transform3D(30.585, 0, 0, 0, 30.585, 0, 0, 0, 30.585, 10.5, 0.622973
 transform = Transform3D(30.585, 0, 0, 0, 30.585, 0, 0, 0, 30.585, 10.5, 0.894992, 11.067)
 
 [node name="Roof" type="CSGBox3D" parent="." unique_id=1698222580]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.85, 9.985804, -8.45)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.852419, 9.985804, -8.363496)
 cast_shadow = 0
 size = Vector3(82.1, 0.4, 56.5)
 material = SubResource("Mat_roof")
@@ -1156,11 +1156,17 @@ product_path = NodePath("../../NavigationRegion3D/Store/IceCream")
 [node name="Zombie" parent="Zombies" unique_id=775020965 instance=ExtResource("5_zombie")]
 transform = Transform3D(2.075, 0, 0, 0, 2.075, 0, 0, 0, 2.075, -14, 0.5, -7.6)
 
+[node name="Zombie5" parent="Zombies" unique_id=1464161323 instance=ExtResource("5_zombie")]
+transform = Transform3D(2.075, 0, 0, 0, 2.075, 0, 0, 0, 2.075, -23.947266, 0.5, -29.218363)
+
 [node name="Zombie2" parent="Zombies" unique_id=1845985964 instance=ExtResource("5_zombie")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -44, 0.5, -10)
 
 [node name="Zombie3" parent="Zombies" unique_id=1413446731 instance=ExtResource("5_zombie")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -32, 0.8505511, 14)
+
+[node name="Zombie4" parent="Zombies" unique_id=1344772650 instance=ExtResource("5_zombie")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -15.69481, 0.8505511, 14)
 
 [node name="HUD" type="CanvasLayer" parent="." unique_id=246323997]
 
